@@ -1,0 +1,28 @@
+{
+  "status": "passed",
+  "scope": "all repository text and decompressed gzip; .git and Python bytecode excluded",
+  "environment_values_read": false,
+  "matched_text_recorded": false,
+  "scanned_files": 277,
+  "gzip_archives": 14,
+  "excluded_python_cache_files": 0,
+  "binary_files": [],
+  "unreadable_files": [],
+  "findings": [],
+  "rules": [
+    "provider_key",
+    "github_token",
+    "aws_access_id",
+    "jwt",
+    "private_key",
+    "literal_bearer",
+    "literal_key_assignment"
+  ],
+  "synthetic_markers": [
+    {
+      "path": "tests/test_agent_adapter.py",
+      "annotation": "module docstring labels all markers as fabricated"
+    }
+  ],
+  "limitation": "shape scan cannot identify every arbitrary opaque credential"
+}

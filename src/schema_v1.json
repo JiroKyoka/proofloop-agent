@@ -1,0 +1,67 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "proofloop-agent/instance-v1",
+  "title": "Proofloop Agent scheduling instance v1",
+  "description": "Discrete multi-resource scheduling constraints. See docs/data_contract.md for semantic checks and objective.",
+  "type": "object",
+  "additionalProperties": true,
+  "required": ["schema_version", "case_id", "seed", "split", "horizon", "resources", "tasks", "feasibility", "optimal_value"],
+  "properties": {
+    "schema_version": {"const": 1},
+    "case_id": {"type": "string", "minLength": 1},
+    "seed": {"type": "integer", "minimum": 0, "maximum": 9223372036854775807},
+    "split": {"enum": ["development", "validation", "holdout", "smoke", "stress"]},
+    "horizon": {"type": "integer", "minimum": 1, "maximum": 48},
+    "resources": {"type": "array", "minItems": 2, "maxItems": 4, "items": {"type": "object", "additionalProperties": false, "required": ["id"], "properties": {"id": {"type": "string", "minLength": 1}}}},
+    "tasks": {
+      "type": "array", "minItems": 4, "maxItems": 12,
+      "items": {
+        "type": "object", "additionalProperties": false,
+        "required": ["id", "duration", "eligible_resources", "predecessors", "weight"],
+        "properties": {
+          "id": {"type": "string", "minLength": 1},
+          "duration": {"type": "integer", "minimum": 1, "maximum": 48},
+          "eligible_resources": {"type": "array", "minItems": 1, "uniqueItems": true, "items": {"type": "string", "minLength": 1}},
+          "predecessors": {"type": "array", "uniqueItems": true, "items": {"type": "string", "minLength": 1}},
+          "due_time": {"oneOf": [{"type": "integer", "minimum": 0, "maximum": 48}, {"type": "null"}]},
+          "weight": {"type": "integer", "minimum": 1, "maximum": 10},
+          "hard_deadline": {"oneOf": [{"type": "integer", "minimum": 0, "maximum": 48}, {"type": "null"}]}
+        }
+      }
+    },
+    "feasibility": {"enum": ["FEASIBLE", "INFEASIBLE", "UNKNOWN"]},
+    "optimal_value": {"oneOf": [{"type": "integer", "minimum": 0, "maximum": 9223372036854775807}, {"type": "null"}]},
+    "oracle_status": {"enum": ["OPTIMAL", "PROVEN_INFEASIBLE", "UNKNOWN_BUDGET"]},
+    "oracle_proof": {
+      "type": "object", "additionalProperties": false,
+      "required": ["method", "max_nodes", "time_limit_seconds", "nodes", "budget_reason"],
+      "properties": {
+        "method": {"const": "deterministic_branch_and_bound_v1"},
+        "max_nodes": {"type": "integer", "minimum": 1},
+        "time_limit_seconds": {"type": "number", "minimum": 0},
+        "nodes": {"type": "integer", "minimum": 0},
+        "budget_reason": {"oneOf": [{"enum": ["NODE_LIMIT", "TIME_LIMIT"]}, {"type": "null"}]}
+      }
+    },
+    "constraints_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "original_constraints": {"type": "object"}
+  },
+  "allOf": [{
+    "if": {"properties": {"split": {"const": "stress"}}, "required": ["split"]},
+    "then": {},
+    "else": {
+      "properties": {
+        "horizon": {"maximum": 12},
+        "resources": {"maxItems": 3},
+        "tasks": {"maxItems": 8, "items": {"properties": {
+          "duration": {"maximum": 12},
+          "due_time": {"oneOf": [{"type": "integer", "minimum": 0, "maximum": 12}, {"type": "null"}]},
+          "hard_deadline": {"oneOf": [{"type": "integer", "minimum": 0, "maximum": 12}, {"type": "null"}]}
+        }}}
+      }
+    }
+  }],
+  "x-objective": "minimize sum_i(weight_i * C_i + 2 * weight_i * max(0, C_i - due_time_i)) when due_time exists; no due_time means zero tardiness cost. hard_deadline is a feasibility bound. C_i=start_i+duration_i; all values are integer.",
+  "x-time-semantics": "Slots are [0,H); task intervals are [start,end); end may equal H.",
+  "x-semantic-validation": "Unique IDs, task/resource references, optional due_time and hard_deadline within the horizon, duration<=horizon, precedence acyclicity, and generator/oracle label consistency are checked by src.constraint_normalizer. Manifest constraints_sha256 is checked by src.final_evaluator."
+}

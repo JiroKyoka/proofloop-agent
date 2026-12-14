@@ -1,0 +1,38 @@
+{
+  "casegen_oracle_label_match_count": 1000,
+  "cases": 1000,
+  "checker_valid_count": 751,
+  "checker_valid_incumbent_count": 751,
+  "csv": "results/solver_benchmark_1000.csv",
+  "execution": "single_process_sequential",
+  "incumbent_count": 751,
+  "input": "examples/cases_1200.jsonl",
+  "latency": {
+    "checker_ms": {
+      "max_ms": 0.31932899946696125,
+      "mean_ms": 0.14014484201197774,
+      "p50_ms": 0.13265000052342657,
+      "p95_ms": 0.21511300019483315
+    },
+    "solver_ms": {
+      "max_ms": 252.268541000376,
+      "mean_ms": 3.4018563429935966,
+      "p50_ms": 0.8375670004170388,
+      "p95_ms": 13.221471999713685
+    },
+    "total_ms": {
+      "max_ms": 252.54847100040934,
+      "mean_ms": 3.5420011850055744,
+      "p50_ms": 0.9540620003463118,
+      "p95_ms": 13.388452000071993
+    }
+  },
+  "max_nodes": 500000,
+  "python_version": "3.12.3",
+  "status_counts": {
+    "OPTIMAL": 751,
+    "PROVEN_INFEASIBLE": 249,
+    "UNKNOWN_BUDGET": 0
+  },
+  "time_limit_seconds": 2.0
+}

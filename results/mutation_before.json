@@ -1,0 +1,733 @@
+{
+  "phase": "before",
+  "python": "3.12.3",
+  "test_modules": [
+    "tests.test_solver",
+    "tests.test_checker",
+    "tests.test_data_contract"
+  ],
+  "source_sha256": {
+    "solver": "37dc50bdae13daddcb4ce35be990a9ef3c7fd4bab718c97b4e5e2a4834dae463",
+    "checker": "a169f55ae5e8c181281424e3134a099bc47082bb5f41a6e5ce8ac3a5558a5dde",
+    "constraint_normalizer": "119ae537a7bb7623d3269d8ac52db70c290c88684bd0d5a139da2e556377cb52"
+  },
+  "test_source_sha256": {
+    "tests.test_solver": "9edfec96135ececa8e6b4fcbc1dffe4febc26ae01a99d421a27b5100514667d6",
+    "tests.test_checker": "cd7f519ad2786ecc11549887e6e5c9fe936e1a3643eb6733c9353c52c91d89b0",
+    "tests.test_data_contract": "ca46b616532e2a3df3a688ab578cd46f7cdbb93ff2efb0a90d14d5e28fc06c15"
+  },
+  "runner_sha256": "c0f1ed4fc5629913865a7f905e60485bfe67403bf90b6fc21bd8f5969815699d",
+  "baseline": {
+    "tests_run": 30,
+    "success": true,
+    "failures": [],
+    "errors": [],
+    "status": "SURVIVED",
+    "elapsed_seconds": 5.142157607000172
+  },
+  "mutants": [
+    {
+      "id": "S01",
+      "module": "solver",
+      "description": "迟到惩罚倍率 2 改为 1",
+      "original": "2 * task.weight * max(0, end - task.due_time)",
+      "replacement": "1 * task.weight * max(0, end - task.due_time)",
+      "equivalent_reason": "",
+      "tests_run": 1,
+      "success": false,
+      "failures": [
+        {
+          "test": "tests.test_solver.ExhaustiveOracleTests.test_constructive_feasible_random_instances_match_oracle (seed=0)",
+          "detail": "Traceback (most recent call last):\n  File \"/home/hatch/workspace/x-to-github/proofloop-agent/.mutation-work-_wk92io7/tests/test_solver.py\", line 105, in test_constructive_feasible_random_instances_match_oracle\n    self.assertEqual(oracle.objective, result.objective)\nAssertionError: 85 != 79\n"
+        }
+      ],
+      "errors": [],
+      "status": "KILLED",
+      "elapsed_seconds": 0.27699958799985325
+    },
+    {
+      "id": "S02",
+      "module": "solver",
+      "description": "节点预算到达边界后仍多访问一个节点",
+      "original": "if nodes >= max_nodes:",
+      "replacement": "if nodes > max_nodes:",
+      "equivalent_reason": "",
+      "tests_run": 30,
+      "success": true,
+      "failures": [],
+      "errors": [],
+      "status": "SURVIVED",
+      "elapsed_seconds": 4.39249437799981
+    },
+    {
+      "id": "S03",
+      "module": "solver",
+      "description": "时间预算恰等于边界时继续搜索",
+      "original": "if perf_counter() - started >= time_limit_seconds:",
+      "replacement": "if perf_counter() - started > time_limit_seconds:",
+      "equivalent_reason": "",
+      "tests_run": 30,
+      "success": true,
+      "failures": [],
+      "errors": [],
+      "status": "SURVIVED",
+      "elapsed_seconds": 3.566835846000231
+    },
+    {
+      "id": "S04",
+      "module": "solver",
+      "description": "前置传播错误拒绝首尾相接",
+      "original": "if a.start >= lower",
+      "replacement": "if a.start > lower",
+      "equivalent_reason": "",
+      "tests_run": 1,
+      "success": false,
+      "failures": [
+        {
+          "test": "tests.test_solver.ExhaustiveOracleTests.test_constructive_feasible_random_instances_match_oracle (seed=1)",
+          "detail": "Traceback (most recent call last):\n  File \"/home/hatch/workspace/x-to-github/proofloop-agent/.mutation-work-_wk92io7/tests/test_solver.py\", line 105, in test_constructive_feasible_random_instances_match_oracle\n    self.assertEqual(oracle.objective, result.objective)\nAssertionError: 74 != 98\n"
+        }
+      ],
+      "errors": [],
+      "status": "KILLED",
+      "elapsed_seconds": 0.18181973799983098
+    },
+    {
+      "id": "S05",
+      "module": "solver",
+      "description": "逆向传播错误拒绝首尾相接",
+      "original": "if a.end <= upper",
+      "replacement": "if a.end < upper",
+      "equivalent_reason": "",
+      "tests_run": 1,
+      "success": false,
+      "failures": [
+        {
+          "test": "tests.test_solver.ExhaustiveOracleTests.test_constructive_feasible_random_instances_match_oracle (seed=1)",
+          "detail": "Traceback (most recent call last):\n  File \"/home/hatch/workspace/x-to-github/proofloop-agent/.mutation-work-_wk92io7/tests/test_solver.py\", line 105, in test_constructive_feasible_random_instances_match_oracle\n    self.assertEqual(oracle.objective, result.objective)\nAssertionError: 74 != 98\n"
+        }
+      ],
+      "errors": [],
+      "status": "KILLED",
+      "elapsed_seconds": 0.16983556199966188
+    },
+    {
+      "id": "S06",
+      "module": "solver",
+      "description": "资源过滤错误拒绝首尾相接",
+      "original": "or a.end <= assignment.start or a.start >= assignment.end",
+      "replacement": "or a.end < assignment.start or a.start > assignment.end",
+      "equivalent_reason": "",
+      "tests_run": 1,
+      "success": false,
+      "failures": [
+        {
+          "test": "tests.test_solver.ExhaustiveOracleTests.test_constructive_feasible_random_instances_match_oracle (seed=1)",
+          "detail": "Traceback (most recent call last):\n  File \"/home/hatch/workspace/x-to-github/proofloop-agent/.mutation-work-_wk92io7/tests/test_solver.py\", line 105, in test_constructive_feasible_random_instances_match_oracle\n    self.assertEqual(oracle.objective, result.objective)\nAssertionError: 74 != 90\n"
+        }
+      ],
+      "errors": [],
+      "status": "KILLED",
+      "elapsed_seconds": 0.18149263700024676
+    },
+    {
+      "id": "S07",
+      "module": "solver",
+      "description": "搜索域忽略硬截止",
+      "original": "limit = min(instance.horizon, task.hard_deadline if task.hard_deadline is not None else instance.horizon)",
+      "replacement": "limit = instance.horizon",
+      "equivalent_reason": "",
+      "tests_run": 1,
+      "success": false,
+      "failures": [
+        {
+          "test": "tests.test_solver.ExhaustiveOracleTests.test_constructive_feasible_random_instances_match_oracle (seed=6)",
+          "detail": "Traceback (most recent call last):\n  File \"/home/hatch/workspace/x-to-github/proofloop-agent/.mutation-work-_wk92io7/tests/test_solver.py\", line 105, in test_constructive_feasible_random_instances_match_oracle\n    self.assertEqual(oracle.objective, result.objective)\nAssertionError: 132 != 80\n"
+        }
+      ],
+      "errors": [],
+      "status": "KILLED",
+      "elapsed_seconds": 0.2236840939999638
+    },
+    {
+      "id": "S08",
+      "module": "solver",
+      "description": "预算耗尽被误写为已证明无解",
+      "original": "\"UNKNOWN_BUDGET\" if budget_reason else",
+      "replacement": "\"PROVEN_INFEASIBLE\" if budget_reason else",
+      "equivalent_reason": "",
+      "tests_run": 2,
+      "success": false,
+      "failures": [
+        {
+          "test": "tests.test_solver.ExhaustiveOracleTests.test_mocked_time_budget_returns_unknown",
+          "detail": "Traceback (most recent call last):\n  File \"/home/hatch/workspace/x-to-github/proofloop-agent/.mutation-work-_wk92io7/tests/test_solver.py\", line 152, in test_mocked_time_budget_returns_unknown\n    self.assertEqual(result.status, \"UNKNOWN_BUDGET\")\nAssertionError: 'PROVEN_INFEASIBLE' != 'UNKNOWN_BUDGET'\n- PROVEN_INFEASIBLE\n+ UNKNOWN_BUDGET\n\n"
+        }
+      ],
+      "errors": [],
+      "status": "KILLED",
+      "elapsed_seconds": 0.24333247599997776
+    },
+    {
+      "id": "S09",
+      "module": "solver",
+      "description": "遗漏恰在硬边界完工的最后开始时刻",
+      "original": "range(limit - task.duration + 1)",
+      "replacement": "range(limit - task.duration)",
+      "equivalent_reason": "",
+      "tests_run": 1,
+      "success": false,
+      "failures": [
+        {
+          "test": "tests.test_solver.ExhaustiveOracleTests.test_constructive_feasible_random_instances_match_oracle (seed=1)",
+          "detail": "Traceback (most recent call last):\n  File \"/home/hatch/workspace/x-to-github/proofloop-agent/.mutation-work-_wk92io7/tests/test_solver.py\", line 105, in test_constructive_feasible_random_instances_match_oracle\n    self.assertEqual(oracle.objective, result.objective)\nAssertionError: 74 != 98\n"
+        }
+      ],
+      "errors": [],
+      "status": "KILLED",
+      "elapsed_seconds": 0.17756237200001124
+    },
+    {
+      "id": "S10",
+      "module": "solver",
+      "description": "取消贪心可行 incumbent",
+      "original": "if greedy.status == \"SCHEDULED\":",
+      "replacement": "if False and greedy.status == \"SCHEDULED\":",
+      "equivalent_reason": "",
+      "tests_run": 30,
+      "success": true,
+      "failures": [],
+      "errors": [],
+      "status": "SURVIVED",
+      "elapsed_seconds": 4.294630632000008
+    },
+    {
+      "id": "S11",
+      "module": "solver",
+      "description": "硬截止为零时被当成未设置",
+      "original": "task.hard_deadline if task.hard_deadline is not None else instance.horizon",
+      "replacement": "task.hard_deadline if task.hard_deadline else instance.horizon",
+      "equivalent_reason": "",
+      "tests_run": 4,
+      "success": false,
+      "failures": [
+        {
+          "test": "tests.test_solver.ExhaustiveOracleTests.test_oracle_matches_solver_and_checker_on_random_small_instances (seed=2)",
+          "detail": "Traceback (most recent call last):\n  File \"/home/hatch/workspace/x-to-github/proofloop-agent/.mutation-work-_wk92io7/tests/test_solver.py\", line 121, in test_oracle_matches_solver_and_checker_on_random_small_instances\n    self.assertEqual(result.status, oracle.status)\nAssertionError: 'OPTIMAL' != 'PROVEN_INFEASIBLE'\n- OPTIMAL\n+ PROVEN_INFEASIBLE\n\n"
+        }
+      ],
+      "errors": [],
+      "status": "KILLED",
+      "elapsed_seconds": 0.31881785499990656
+    },
+    {
+      "id": "S12",
+      "module": "solver",
+      "description": "资源冲突过滤恒放行",
+      "original": "a.resource_id != assignment.resource_id",
+      "replacement": "True",
+      "equivalent_reason": "",
+      "tests_run": 1,
+      "success": false,
+      "failures": [
+        {
+          "test": "tests.test_solver.ExhaustiveOracleTests.test_constructive_feasible_random_instances_match_oracle (seed=0)",
+          "detail": "Traceback (most recent call last):\n  File \"/home/hatch/workspace/x-to-github/proofloop-agent/.mutation-work-_wk92io7/tests/test_solver.py\", line 105, in test_constructive_feasible_random_instances_match_oracle\n    self.assertEqual(oracle.objective, result.objective)\nAssertionError: 85 != 73\n"
+        }
+      ],
+      "errors": [],
+      "status": "KILLED",
+      "elapsed_seconds": 0.2424754710000343
+    },
+    {
+      "id": "S13",
+      "module": "solver",
+      "description": "整数下界剪枝的等价写法",
+      "original": "bound >= best_value",
+      "replacement": "bound > best_value - 1",
+      "equivalent_reason": "规范输入的时长、权重、完工时刻与成本均为整数；对整数 b,v，b>=v 等价于 b>v-1，剪枝与节点行为相同。",
+      "tests_run": 30,
+      "success": true,
+      "failures": [],
+      "errors": [],
+      "status": "SURVIVED",
+      "elapsed_seconds": 5.0716186990002825
+    },
+    {
+      "id": "C01",
+      "module": "checker",
+      "description": "迟到惩罚倍率 2 改为 1",
+      "original": "TARDINESS_MULTIPLIER = 2",
+      "replacement": "TARDINESS_MULTIPLIER = 1",
+      "equivalent_reason": "",
+      "tests_run": 1,
+      "success": false,
+      "failures": [
+        {
+          "test": "tests.test_solver.ExhaustiveOracleTests.test_constructive_feasible_random_instances_match_oracle (seed=0)",
+          "detail": "Traceback (most recent call last):\n  File \"/home/hatch/workspace/x-to-github/proofloop-agent/.mutation-work-_wk92io7/tests/test_solver.py\", line 106, in test_constructive_feasible_random_instances_match_oracle\n    self.assertTrue(check_schedule(case, result.assignments, result.objective).valid)\nAssertionError: False is not true\n"
+        }
+      ],
+      "errors": [],
+      "status": "KILLED",
+      "elapsed_seconds": 0.231224535000365
+    },
+    {
+      "id": "C02",
+      "module": "checker",
+      "description": "恰在 H 完工误判为时域违反",
+      "original": "actual_end > instance.horizon",
+      "replacement": "actual_end >= instance.horizon",
+      "equivalent_reason": "",
+      "tests_run": 1,
+      "success": false,
+      "failures": [
+        {
+          "test": "tests.test_solver.ExhaustiveOracleTests.test_constructive_feasible_random_instances_match_oracle (seed=2)",
+          "detail": "Traceback (most recent call last):\n  File \"/home/hatch/workspace/x-to-github/proofloop-agent/.mutation-work-_wk92io7/tests/test_solver.py\", line 106, in test_constructive_feasible_random_instances_match_oracle\n    self.assertTrue(check_schedule(case, result.assignments, result.objective).valid)\nAssertionError: False is not true\n"
+        }
+      ],
+      "errors": [],
+      "status": "KILLED",
+      "elapsed_seconds": 0.2548197779997281
+    },
+    {
+      "id": "C03",
+      "module": "checker",
+      "description": "恰在硬截止完工误判违反",
+      "original": "actual_end > hard_deadline",
+      "replacement": "actual_end >= hard_deadline",
+      "equivalent_reason": "",
+      "tests_run": 1,
+      "success": false,
+      "failures": [
+        {
+          "test": "tests.test_solver.ExhaustiveOracleTests.test_constructive_feasible_random_instances_match_oracle (seed=0)",
+          "detail": "Traceback (most recent call last):\n  File \"/home/hatch/workspace/x-to-github/proofloop-agent/.mutation-work-_wk92io7/tests/test_solver.py\", line 106, in test_constructive_feasible_random_instances_match_oracle\n    self.assertTrue(check_schedule(case, result.assignments, result.objective).valid)\nAssertionError: False is not true\n"
+        }
+      ],
+      "errors": [],
+      "status": "KILLED",
+      "elapsed_seconds": 0.27911649300040153
+    },
+    {
+      "id": "C04",
+      "module": "checker",
+      "description": "前后任务相接误判前置违反",
+      "original": "if predecessor.end > successor.start:",
+      "replacement": "if predecessor.end >= successor.start:",
+      "equivalent_reason": "",
+      "tests_run": 1,
+      "success": false,
+      "failures": [
+        {
+          "test": "tests.test_solver.ExhaustiveOracleTests.test_constructive_feasible_random_instances_match_oracle (seed=0)",
+          "detail": "Traceback (most recent call last):\n  File \"/home/hatch/workspace/x-to-github/proofloop-agent/.mutation-work-_wk92io7/tests/test_solver.py\", line 106, in test_constructive_feasible_random_instances_match_oracle\n    self.assertTrue(check_schedule(case, result.assignments, result.objective).valid)\nAssertionError: False is not true\n"
+        }
+      ],
+      "errors": [],
+      "status": "KILLED",
+      "elapsed_seconds": 0.20713573200009705
+    },
+    {
+      "id": "C05",
+      "module": "checker",
+      "description": "区间预筛少一次提前终止（等价）",
+      "original": "if right.start >= left.end:",
+      "replacement": "if right.start > left.end:",
+      "equivalent_reason": "right.start==left.end 时继续进入严格重叠条件，但 right.start<left.end 为假；后续区间有序，其开始时刻不会更早，返回的反例和目标不变。",
+      "tests_run": 30,
+      "success": true,
+      "failures": [],
+      "errors": [],
+      "status": "SURVIVED",
+      "elapsed_seconds": 3.588321504000305
+    },
+    {
+      "id": "C06",
+      "module": "checker",
+      "description": "信任提交的 end 而非独立重算",
+      "original": "actual_end = start + task.duration",
+      "replacement": "actual_end = supplied_end if _is_integer(supplied_end) else start + task.duration",
+      "equivalent_reason": "",
+      "tests_run": 8,
+      "success": false,
+      "failures": [
+        {
+          "test": "tests.test_checker.CheckerTests.test_checker_recomputes_end_and_objective",
+          "detail": "Traceback (most recent call last):\n  File \"/home/hatch/workspace/x-to-github/proofloop-agent/.mutation-work-_wk92io7/tests/test_checker.py\", line 130, in test_checker_recomputes_end_and_objective\n    self.assertIn(\"END_MISMATCH\", codes)\nAssertionError: 'END_MISMATCH' not found in {'OBJECTIVE_MISMATCH', 'PRECEDENCE_ORDER', 'RESOURCE_OVERLAP'}\n"
+        }
+      ],
+      "errors": [],
+      "status": "KILLED",
+      "elapsed_seconds": 0.2516228120002779
+    },
+    {
+      "id": "C07",
+      "module": "checker",
+      "description": "把 bool 当成合法整数",
+      "original": "return isinstance(value, int) and not isinstance(value, bool)",
+      "replacement": "return isinstance(value, int)",
+      "equivalent_reason": "",
+      "tests_run": 30,
+      "success": true,
+      "failures": [],
+      "errors": [],
+      "status": "SURVIVED",
+      "elapsed_seconds": 3.5427359270001944
+    },
+    {
+      "id": "C08",
+      "module": "checker",
+      "description": "不校验声称目标的整数类型",
+      "original": "if not _is_integer(claimed_objective):",
+      "replacement": "if False and not _is_integer(claimed_objective):",
+      "equivalent_reason": "",
+      "tests_run": 30,
+      "success": true,
+      "failures": [],
+      "errors": [],
+      "status": "SURVIVED",
+      "elapsed_seconds": 3.584092731000055
+    },
+    {
+      "id": "C09",
+      "module": "checker",
+      "description": "跳过资源资格检查",
+      "original": "elif resource_id not in task_by_id[task_id].eligible_resources:",
+      "replacement": "elif False and resource_id not in task_by_id[task_id].eligible_resources:",
+      "equivalent_reason": "",
+      "tests_run": 9,
+      "success": false,
+      "failures": [
+        {
+          "test": "tests.test_checker.CheckerTests.test_duplicate_missing_and_ineligible_assignments_are_reported",
+          "detail": "Traceback (most recent call last):\n  File \"/home/hatch/workspace/x-to-github/proofloop-agent/.mutation-work-_wk92io7/tests/test_checker.py\", line 179, in test_duplicate_missing_and_ineligible_assignments_are_reported\n    self.assertIn(\"RESOURCE_INELIGIBLE\", codes)\nAssertionError: 'RESOURCE_INELIGIBLE' not found in {'DUPLICATE_TASK', 'RESOURCE_OVERLAP', 'MISSING_TASK'}\n"
+        }
+      ],
+      "errors": [],
+      "status": "KILLED",
+      "elapsed_seconds": 0.35309717299969634
+    },
+    {
+      "id": "C10",
+      "module": "checker",
+      "description": "跳过重复任务反例",
+      "original": "if task_id in seen:",
+      "replacement": "if False and task_id in seen:",
+      "equivalent_reason": "",
+      "tests_run": 9,
+      "success": false,
+      "failures": [
+        {
+          "test": "tests.test_checker.CheckerTests.test_duplicate_missing_and_ineligible_assignments_are_reported",
+          "detail": "Traceback (most recent call last):\n  File \"/home/hatch/workspace/x-to-github/proofloop-agent/.mutation-work-_wk92io7/tests/test_checker.py\", line 177, in test_duplicate_missing_and_ineligible_assignments_are_reported\n    self.assertIn(\"DUPLICATE_TASK\", codes)\nAssertionError: 'DUPLICATE_TASK' not found in {'MISSING_TASK', 'RESOURCE_OVERLAP', 'RESOURCE_INELIGIBLE'}\n"
+        }
+      ],
+      "errors": [],
+      "status": "KILLED",
+      "elapsed_seconds": 0.2630812900001729
+    },
+    {
+      "id": "C11",
+      "module": "checker",
+      "description": "跳过缺失任务反例",
+      "original": "if task_id not in seen:",
+      "replacement": "if False and task_id not in seen:",
+      "equivalent_reason": "",
+      "tests_run": 9,
+      "success": false,
+      "failures": [
+        {
+          "test": "tests.test_checker.CheckerTests.test_duplicate_missing_and_ineligible_assignments_are_reported",
+          "detail": "Traceback (most recent call last):\n  File \"/home/hatch/workspace/x-to-github/proofloop-agent/.mutation-work-_wk92io7/tests/test_checker.py\", line 178, in test_duplicate_missing_and_ineligible_assignments_are_reported\n    self.assertIn(\"MISSING_TASK\", codes)\nAssertionError: 'MISSING_TASK' not found in {'DUPLICATE_TASK', 'RESOURCE_OVERLAP', 'RESOURCE_INELIGIBLE'}\n"
+        }
+      ],
+      "errors": [],
+      "status": "KILLED",
+      "elapsed_seconds": 0.26344594700003654
+    },
+    {
+      "id": "C12",
+      "module": "checker",
+      "description": "允许负开始时刻",
+      "original": "if start < 0 or actual_end > instance.horizon:",
+      "replacement": "if actual_end > instance.horizon:",
+      "equivalent_reason": "",
+      "tests_run": 11,
+      "success": false,
+      "failures": [],
+      "errors": [
+        {
+          "test": "tests.test_checker.CheckerTests.test_horizon_violation_uses_half_open_interval_bounds",
+          "detail": "Traceback (most recent call last):\n  File \"/home/hatch/workspace/x-to-github/proofloop-agent/.mutation-work-_wk92io7/tests/test_checker.py\", line 158, in test_horizon_violation_uses_half_open_interval_bounds\n    violation = next(v for v in result.violations if v.code == \"TIME_HORIZON\")\n                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nStopIteration\n"
+        }
+      ],
+      "status": "TEST_ERROR",
+      "elapsed_seconds": 0.2619731279996813
+    },
+    {
+      "id": "C13",
+      "module": "checker",
+      "description": "重叠反例左界错误取 min",
+      "original": "{max(left.start, right.start)}, {min(left.end, right.end)}",
+      "replacement": "{min(left.start, right.start)}, {min(left.end, right.end)}",
+      "equivalent_reason": "",
+      "tests_run": 30,
+      "success": true,
+      "failures": [],
+      "errors": [],
+      "status": "SURVIVED",
+      "elapsed_seconds": 3.598777528000028
+    },
+    {
+      "id": "C14",
+      "module": "checker",
+      "description": "把 mapping 中不存在的字段当成存在",
+      "original": "return name in record, record.get(name)",
+      "replacement": "return True, record.get(name)",
+      "equivalent_reason": "",
+      "tests_run": 30,
+      "success": true,
+      "failures": [],
+      "errors": [],
+      "status": "SURVIVED",
+      "elapsed_seconds": 3.6532871529998374
+    },
+    {
+      "id": "N01",
+      "module": "constraint_normalizer",
+      "description": "bool 被当成整数",
+      "original": "if isinstance(value, bool) or not isinstance(value, int):",
+      "replacement": "if not isinstance(value, int):",
+      "equivalent_reason": "",
+      "tests_run": 28,
+      "success": false,
+      "failures": [
+        {
+          "test": "tests.test_data_contract.CasegenTests.test_schema_rejects_type_and_unknown_predecessor",
+          "detail": "Traceback (most recent call last):\n  File \"/home/hatch/workspace/x-to-github/proofloop-agent/.mutation-work-_wk92io7/tests/test_data_contract.py\", line 45, in test_schema_rejects_type_and_unknown_predecessor\n    with self.assertRaises(NormalizationError) as caught:\nAssertionError: NormalizationError not raised\n"
+        }
+      ],
+      "errors": [],
+      "status": "KILLED",
+      "elapsed_seconds": 3.5528907889997754
+    },
+    {
+      "id": "N02",
+      "module": "constraint_normalizer",
+      "description": "错误拒绝整数下界",
+      "original": "if value < low or value > high:",
+      "replacement": "if value <= low or value > high:",
+      "equivalent_reason": "",
+      "tests_run": 1,
+      "success": false,
+      "failures": [],
+      "errors": [
+        {
+          "test": "tests.test_solver.ExhaustiveOracleTests.test_constructive_feasible_random_instances_match_oracle (seed=0)",
+          "detail": "Traceback (most recent call last):\n  File \"/home/hatch/workspace/x-to-github/proofloop-agent/.mutation-work-_wk92io7/tests/test_solver.py\", line 101, in test_constructive_feasible_random_instances_match_oracle\n    oracle = exhaustive_oracle(case)\n             ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/hatch/workspace/x-to-github/proofloop-agent/.mutation-work-_wk92io7/src/exhaustive_oracle.py\", line 71, in exhaustive_oracle\n    instance = raw if isinstance(raw, Instance) else normalize_instance(raw)\n                                                     ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/hatch/workspace/x-to-github/proofloop-agent/.mutation-work-_wk92io7/src/constraint_normalizer.py\", line 79, in normalize_instance\n    schema_version = _integer(raw.get(\"schema_version\"), \"$.schema_version\", 1, 1)\n                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/hatch/workspace/x-to-github/proofloop-agent/.mutation-work-_wk92io7/src/constraint_normalizer.py\", line 56, in _integer\n    _reject(\"RANGE_INTEGER\", path, f\"must be in [{low}, {high}]\")\n  File \"/home/hatch/workspace/x-to-github/proofloop-agent/.mutation-work-_wk92io7/src/constraint_normalizer.py\", line 49, in _reject\n    raise NormalizationError(code, path, message)\nsrc.constraint_normalizer.NormalizationError: RANGE_INTEGER at $.schema_version: must be in [1, 1]\n"
+        }
+      ],
+      "status": "TEST_ERROR",
+      "elapsed_seconds": 0.17929035399993154
+    },
+    {
+      "id": "N03",
+      "module": "constraint_normalizer",
+      "description": "错误拒绝整数上界",
+      "original": "if value < low or value > high:",
+      "replacement": "if value < low or value >= high:",
+      "equivalent_reason": "",
+      "tests_run": 1,
+      "success": false,
+      "failures": [],
+      "errors": [
+        {
+          "test": "tests.test_solver.ExhaustiveOracleTests.test_constructive_feasible_random_instances_match_oracle (seed=0)",
+          "detail": "Traceback (most recent call last):\n  File \"/home/hatch/workspace/x-to-github/proofloop-agent/.mutation-work-_wk92io7/tests/test_solver.py\", line 101, in test_constructive_feasible_random_instances_match_oracle\n    oracle = exhaustive_oracle(case)\n             ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/hatch/workspace/x-to-github/proofloop-agent/.mutation-work-_wk92io7/src/exhaustive_oracle.py\", line 71, in exhaustive_oracle\n    instance = raw if isinstance(raw, Instance) else normalize_instance(raw)\n                                                     ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/hatch/workspace/x-to-github/proofloop-agent/.mutation-work-_wk92io7/src/constraint_normalizer.py\", line 79, in normalize_instance\n    schema_version = _integer(raw.get(\"schema_version\"), \"$.schema_version\", 1, 1)\n                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/hatch/workspace/x-to-github/proofloop-agent/.mutation-work-_wk92io7/src/constraint_normalizer.py\", line 56, in _integer\n    _reject(\"RANGE_INTEGER\", path, f\"must be in [{low}, {high}]\")\n  File \"/home/hatch/workspace/x-to-github/proofloop-agent/.mutation-work-_wk92io7/src/constraint_normalizer.py\", line 49, in _reject\n    raise NormalizationError(code, path, message)\nsrc.constraint_normalizer.NormalizationError: RANGE_INTEGER at $.schema_version: must be in [1, 1]\n"
+        }
+      ],
+      "status": "TEST_ERROR",
+      "elapsed_seconds": 0.1732812410000406
+    },
+    {
+      "id": "N04",
+      "module": "constraint_normalizer",
+      "description": "不拒绝重复资源 ID",
+      "original": "if rid in resource_ids:",
+      "replacement": "if False and rid in resource_ids:",
+      "equivalent_reason": "",
+      "tests_run": 30,
+      "success": true,
+      "failures": [],
+      "errors": [],
+      "status": "SURVIVED",
+      "elapsed_seconds": 3.701772670000082
+    },
+    {
+      "id": "N05",
+      "module": "constraint_normalizer",
+      "description": "不拒绝重复资源资格",
+      "original": "if len(set(eligible)) != len(eligible):",
+      "replacement": "if False and len(set(eligible)) != len(eligible):",
+      "equivalent_reason": "",
+      "tests_run": 30,
+      "success": true,
+      "failures": [],
+      "errors": [],
+      "status": "SURVIVED",
+      "elapsed_seconds": 3.736184867999782
+    },
+    {
+      "id": "N06",
+      "module": "constraint_normalizer",
+      "description": "不拒绝重复前置 ID",
+      "original": "if len(set(predecessors)) != len(predecessors):",
+      "replacement": "if False and len(set(predecessors)) != len(predecessors):",
+      "equivalent_reason": "",
+      "tests_run": 30,
+      "success": true,
+      "failures": [],
+      "errors": [],
+      "status": "SURVIVED",
+      "elapsed_seconds": 3.5584642290000374
+    },
+    {
+      "id": "N07",
+      "module": "constraint_normalizer",
+      "description": "自前置失去专用拒绝码",
+      "original": "if tid in predecessors:",
+      "replacement": "if False and tid in predecessors:",
+      "equivalent_reason": "",
+      "tests_run": 30,
+      "success": true,
+      "failures": [],
+      "errors": [],
+      "status": "SURVIVED",
+      "elapsed_seconds": 3.6825242780000735
+    },
+    {
+      "id": "N08",
+      "module": "constraint_normalizer",
+      "description": "不拒绝未知资源引用",
+      "original": "if unknown_resources:",
+      "replacement": "if False and unknown_resources:",
+      "equivalent_reason": "",
+      "tests_run": 29,
+      "success": false,
+      "failures": [
+        {
+          "test": "tests.test_data_contract.CasegenTests.test_schema_rejects_unknown_resource_with_reason",
+          "detail": "Traceback (most recent call last):\n  File \"/home/hatch/workspace/x-to-github/proofloop-agent/.mutation-work-_wk92io7/tests/test_data_contract.py\", line 37, in test_schema_rejects_unknown_resource_with_reason\n    with self.assertRaises(NormalizationError) as caught:\nAssertionError: NormalizationError not raised\n"
+        }
+      ],
+      "errors": [],
+      "status": "KILLED",
+      "elapsed_seconds": 3.5265272330002517
+    },
+    {
+      "id": "N09",
+      "module": "constraint_normalizer",
+      "description": "OPTIMAL 可缺少最优值",
+      "original": "if oracle_status == \"OPTIMAL\" and optimal_value is None:",
+      "replacement": "if False and oracle_status == \"OPTIMAL\" and optimal_value is None:",
+      "equivalent_reason": "",
+      "tests_run": 30,
+      "success": true,
+      "failures": [],
+      "errors": [],
+      "status": "SURVIVED",
+      "elapsed_seconds": 3.6306862309997996
+    },
+    {
+      "id": "N10",
+      "module": "constraint_normalizer",
+      "description": "UNKNOWN_BUDGET 可冒充已知最优值",
+      "original": "if oracle_status == \"UNKNOWN_BUDGET\" and optimal_value is not None:",
+      "replacement": "if False and oracle_status == \"UNKNOWN_BUDGET\" and optimal_value is not None:",
+      "equivalent_reason": "",
+      "tests_run": 30,
+      "success": true,
+      "failures": [],
+      "errors": [],
+      "status": "SURVIVED",
+      "elapsed_seconds": 3.5756122810003035
+    },
+    {
+      "id": "N11",
+      "module": "constraint_normalizer",
+      "description": "已证明无解可配 FEASIBLE 标签",
+      "original": "if oracle_status == \"PROVEN_INFEASIBLE\" and feasibility == \"FEASIBLE\":",
+      "replacement": "if False and oracle_status == \"PROVEN_INFEASIBLE\" and feasibility == \"FEASIBLE\":",
+      "equivalent_reason": "",
+      "tests_run": 30,
+      "success": true,
+      "failures": [],
+      "errors": [],
+      "status": "SURVIVED",
+      "elapsed_seconds": 3.624091708999913
+    },
+    {
+      "id": "N12",
+      "module": "constraint_normalizer",
+      "description": "未知前置引用失去专用拒绝码",
+      "original": "if unknown_tasks:",
+      "replacement": "if False and unknown_tasks:",
+      "equivalent_reason": "",
+      "tests_run": 28,
+      "success": false,
+      "failures": [
+        {
+          "test": "tests.test_data_contract.CasegenTests.test_schema_rejects_type_and_unknown_predecessor",
+          "detail": "Traceback (most recent call last):\n  File \"/home/hatch/workspace/x-to-github/proofloop-agent/.mutation-work-_wk92io7/tests/test_data_contract.py\", line 53, in test_schema_rejects_type_and_unknown_predecessor\n    self.assertEqual(caught.exception.code, \"UNKNOWN_TASK\")\nAssertionError: 'PRECEDENCE_CYCLE' != 'UNKNOWN_TASK'\n- PRECEDENCE_CYCLE\n+ UNKNOWN_TASK\n\n"
+        }
+      ],
+      "errors": [],
+      "status": "KILLED",
+      "elapsed_seconds": 3.5860443090000444
+    },
+    {
+      "id": "N13",
+      "module": "constraint_normalizer",
+      "description": "允许 task 额外未知字段",
+      "original": "if not required_task_fields <= set(item) or set(item) - required_task_fields - optional_task_fields:",
+      "replacement": "if not required_task_fields <= set(item):",
+      "equivalent_reason": "",
+      "tests_run": 30,
+      "success": true,
+      "failures": [],
+      "errors": [],
+      "status": "SURVIVED",
+      "elapsed_seconds": 3.5898264429997653
+    },
+    {
+      "id": "N14",
+      "module": "constraint_normalizer",
+      "description": "无 soft due 被改为 due=0",
+      "original": "due_time=None if item.get(\"due_time\") is None else",
+      "replacement": "due_time=0 if item.get(\"due_time\") is None else",
+      "equivalent_reason": "",
+      "tests_run": 8,
+      "success": false,
+      "failures": [
+        {
+          "test": "tests.test_checker.CheckerTests.test_checker_recomputes_end_and_objective",
+          "detail": "Traceback (most recent call last):\n  File \"/home/hatch/workspace/x-to-github/proofloop-agent/.mutation-work-_wk92io7/tests/test_checker.py\", line 132, in test_checker_recomputes_end_and_objective\n    self.assertEqual(result.objective, 13)\nAssertionError: 17 != 13\n"
+        }
+      ],
+      "errors": [],
+      "status": "KILLED",
+      "elapsed_seconds": 0.26312192100022
+    }
+  ],
+  "total": 41,
+  "killed": 21,
+  "survived": 17,
+  "equivalent_survivors": 2,
+  "errors_or_timeouts": 3,
+  "raw_kill_rate": 0.5121951219512195,
+  "adjusted_kill_rate": 0.5384615384615384,
+  "elapsed_seconds": 85.56034868500001,
+  "production_sources_unchanged": true
+}

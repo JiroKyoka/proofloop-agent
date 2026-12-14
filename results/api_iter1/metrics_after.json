@@ -1,0 +1,382 @@
+{
+  "phase": "after",
+  "events": 1080,
+  "prompt_versions": [
+    "scheduling-constraints-v2"
+  ],
+  "conditions": {
+    "B1": {
+      "completed": 360,
+      "planned": 360,
+      "first_pass_count": 360,
+      "final_pass_count": 360,
+      "first_failure_count": 0,
+      "final_failure_count": 0,
+      "parse_mismatch_runs": 0,
+      "first_failure_categories": {},
+      "final_failure_categories": {},
+      "parse_field_errors": {
+        "tasks": {
+          "fp": 0,
+          "fn": 0,
+          "mismatch_runs": 0
+        },
+        "duration": {
+          "fp": 0,
+          "fn": 0,
+          "mismatch_runs": 0
+        },
+        "eligible_resources": {
+          "fp": 0,
+          "fn": 0,
+          "mismatch_runs": 0
+        },
+        "predecessors": {
+          "fp": 0,
+          "fn": 0,
+          "mismatch_runs": 0
+        },
+        "due_time": {
+          "fp": 0,
+          "fn": 0,
+          "mismatch_runs": 0
+        },
+        "hard_deadline": {
+          "fp": 0,
+          "fn": 0,
+          "mismatch_runs": 0
+        },
+        "horizon": {
+          "fp": 0,
+          "fn": 0,
+          "mismatch_runs": 0
+        },
+        "resources": {
+          "fp": 0,
+          "fn": 0,
+          "mismatch_runs": 0
+        },
+        "weight": {
+          "fp": 0,
+          "fn": 0,
+          "mismatch_runs": 0
+        }
+      },
+      "parse_mismatch_example": null,
+      "metrics_repeat_level": {
+        "parse_f1": {
+          "mean": 1.0,
+          "std": 0.0,
+          "mean_denominator_per_repeat": 36.0
+        },
+        "first_pass": {
+          "mean": 1.0,
+          "std": 0.0,
+          "mean_denominator_per_repeat": 36.0
+        },
+        "final_pass": {
+          "mean": 1.0,
+          "std": 0.0,
+          "mean_denominator_per_repeat": 36.0
+        },
+        "objective_gap": {
+          "mean": 0.0,
+          "std": 0.0,
+          "mean_denominator_per_repeat": 28.0
+        },
+        "repair_success": {
+          "mean": null,
+          "std": null,
+          "mean_denominator_per_repeat": 0
+        },
+        "latency_seconds": {
+          "mean": 12.147644951252767,
+          "std": 0.8028089781979221,
+          "mean_denominator_per_repeat": 36.0
+        },
+        "api_calls": {
+          "mean": 1.0055555555555555,
+          "std": 0.011712139482105068,
+          "mean_denominator_per_repeat": 36.0
+        },
+        "input_tokens": {
+          "mean": 4292.908253968254,
+          "std": 1.1412615748106354,
+          "mean_denominator_per_repeat": 35.8
+        },
+        "output_tokens": {
+          "mean": 352.0111904761905,
+          "std": 4.058269410412,
+          "mean_denominator_per_repeat": 35.8
+        },
+        "tokens_per_success": {
+          "mean": 4644.919444444445,
+          "std": 4.547742183404277,
+          "mean_denominator_per_repeat": 35.8
+        }
+      },
+      "http_attempts": 362,
+      "usage_complete_runs": 358,
+      "input_tokens_observed": 1545350,
+      "output_tokens_observed": 126755,
+      "retry_api_errors": {
+        "TOTAL_TIMEOUT": 2
+      }
+    },
+    "B2": {
+      "completed": 360,
+      "planned": 360,
+      "first_pass_count": 360,
+      "final_pass_count": 360,
+      "first_failure_count": 0,
+      "final_failure_count": 0,
+      "parse_mismatch_runs": 0,
+      "first_failure_categories": {},
+      "final_failure_categories": {},
+      "parse_field_errors": {
+        "tasks": {
+          "fp": 0,
+          "fn": 0,
+          "mismatch_runs": 0
+        },
+        "duration": {
+          "fp": 0,
+          "fn": 0,
+          "mismatch_runs": 0
+        },
+        "eligible_resources": {
+          "fp": 0,
+          "fn": 0,
+          "mismatch_runs": 0
+        },
+        "predecessors": {
+          "fp": 0,
+          "fn": 0,
+          "mismatch_runs": 0
+        },
+        "due_time": {
+          "fp": 0,
+          "fn": 0,
+          "mismatch_runs": 0
+        },
+        "hard_deadline": {
+          "fp": 0,
+          "fn": 0,
+          "mismatch_runs": 0
+        },
+        "horizon": {
+          "fp": 0,
+          "fn": 0,
+          "mismatch_runs": 0
+        },
+        "resources": {
+          "fp": 0,
+          "fn": 0,
+          "mismatch_runs": 0
+        },
+        "weight": {
+          "fp": 0,
+          "fn": 0,
+          "mismatch_runs": 0
+        }
+      },
+      "parse_mismatch_example": null,
+      "metrics_repeat_level": {
+        "parse_f1": {
+          "mean": 1.0,
+          "std": 0.0,
+          "mean_denominator_per_repeat": 36.0
+        },
+        "first_pass": {
+          "mean": 1.0,
+          "std": 0.0,
+          "mean_denominator_per_repeat": 36.0
+        },
+        "final_pass": {
+          "mean": 1.0,
+          "std": 0.0,
+          "mean_denominator_per_repeat": 36.0
+        },
+        "objective_gap": {
+          "mean": 0.0,
+          "std": 0.0,
+          "mean_denominator_per_repeat": 28.0
+        },
+        "repair_success": {
+          "mean": null,
+          "std": null,
+          "mean_denominator_per_repeat": 0
+        },
+        "latency_seconds": {
+          "mean": 11.604364766147215,
+          "std": 0.6034251396386133,
+          "mean_denominator_per_repeat": 36.0
+        },
+        "api_calls": {
+          "mean": 1.0,
+          "std": 0.0,
+          "mean_denominator_per_repeat": 36.0
+        },
+        "input_tokens": {
+          "mean": 4292.638888888889,
+          "std": 0.0,
+          "mean_denominator_per_repeat": 36.0
+        },
+        "output_tokens": {
+          "mean": 349.71388888888885,
+          "std": 3.305258571574356,
+          "mean_denominator_per_repeat": 36.0
+        },
+        "tokens_per_success": {
+          "mean": 4642.352777777778,
+          "std": 3.3052585715743636,
+          "mean_denominator_per_repeat": 36.0
+        }
+      },
+      "http_attempts": 360,
+      "usage_complete_runs": 360,
+      "input_tokens_observed": 1545350,
+      "output_tokens_observed": 125897,
+      "retry_api_errors": {}
+    },
+    "B3": {
+      "completed": 360,
+      "planned": 360,
+      "first_pass_count": 359,
+      "final_pass_count": 360,
+      "first_failure_count": 1,
+      "final_failure_count": 0,
+      "parse_mismatch_runs": 1,
+      "first_failure_categories": {
+        "wrong_value": 1
+      },
+      "final_failure_categories": {},
+      "parse_field_errors": {
+        "tasks": {
+          "fp": 0,
+          "fn": 0,
+          "mismatch_runs": 0
+        },
+        "duration": {
+          "fp": 0,
+          "fn": 0,
+          "mismatch_runs": 0
+        },
+        "eligible_resources": {
+          "fp": 0,
+          "fn": 0,
+          "mismatch_runs": 0
+        },
+        "predecessors": {
+          "fp": 0,
+          "fn": 0,
+          "mismatch_runs": 0
+        },
+        "due_time": {
+          "fp": 1,
+          "fn": 1,
+          "mismatch_runs": 1
+        },
+        "hard_deadline": {
+          "fp": 0,
+          "fn": 0,
+          "mismatch_runs": 0
+        },
+        "horizon": {
+          "fp": 0,
+          "fn": 0,
+          "mismatch_runs": 0
+        },
+        "resources": {
+          "fp": 0,
+          "fn": 0,
+          "mismatch_runs": 0
+        },
+        "weight": {
+          "fp": 0,
+          "fn": 0,
+          "mismatch_runs": 0
+        }
+      },
+      "parse_mismatch_example": {
+        "case_id": "case-00201105",
+        "condition": "B3",
+        "repeat": 8,
+        "task_id": "T3",
+        "field": "due_time",
+        "expected": 6,
+        "observed": 12,
+        "other_deadline_field": 12
+      },
+      "metrics_repeat_level": {
+        "parse_f1": {
+          "mean": 0.999942396313364,
+          "std": 0.00018215885139218258,
+          "mean_denominator_per_repeat": 36.0
+        },
+        "first_pass": {
+          "mean": 0.9972222222222221,
+          "std": 0.008784104611578835,
+          "mean_denominator_per_repeat": 36.0
+        },
+        "final_pass": {
+          "mean": 1.0,
+          "std": 0.0,
+          "mean_denominator_per_repeat": 36.0
+        },
+        "objective_gap": {
+          "mean": 0.0,
+          "std": 0.0,
+          "mean_denominator_per_repeat": 28.0
+        },
+        "repair_success": {
+          "mean": 1.0,
+          "std": null,
+          "mean_denominator_per_repeat": 1.0
+        },
+        "latency_seconds": {
+          "mean": 11.688102185072196,
+          "std": 0.5099178612330627,
+          "mean_denominator_per_repeat": 36.0
+        },
+        "api_calls": {
+          "mean": 1.0027777777777778,
+          "std": 0.0087841046115788,
+          "mean_denominator_per_repeat": 36.0
+        },
+        "input_tokens": {
+          "mean": 4305.811111111111,
+          "std": 41.65422406810695,
+          "mean_denominator_per_repeat": 36.0
+        },
+        "output_tokens": {
+          "mean": 352.0722222222222,
+          "std": 5.099560889135717,
+          "mean_denominator_per_repeat": 36.0
+        },
+        "tokens_per_success": {
+          "mean": 4657.883333333333,
+          "std": 45.89291450970181,
+          "mean_denominator_per_repeat": 36.0
+        }
+      },
+      "http_attempts": 361,
+      "usage_complete_runs": 360,
+      "input_tokens_observed": 1550092,
+      "output_tokens_observed": 126746,
+      "retry_api_errors": {}
+    }
+  },
+  "run_status": {
+    "phase": "after",
+    "blocked": false,
+    "reason": null,
+    "newly_completed": 1080,
+    "total_completed": 1080,
+    "pending_at_stop": 0,
+    "planned": 1080,
+    "workers": 8,
+    "retry_limit": 2,
+    "prompt_version": "scheduling-constraints-v2"
+  }
+}

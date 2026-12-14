@@ -1,0 +1,11 @@
+{"case_id": "case-00900001", "failure_category": "HORIZON_EXCEEDED", "failure_reason": "HORIZON_EXCEEDED:T4:16>12", "known_feasibility": "INFEASIBLE", "seed": 900001, "split": "smoke"}
+{"case_id": "case-00900003", "failure_category": "HORIZON_EXCEEDED", "failure_reason": "HORIZON_EXCEEDED:T4:16>12", "known_feasibility": "INFEASIBLE", "seed": 900003, "split": "smoke"}
+{"case_id": "case-00900004", "failure_category": "HORIZON_EXCEEDED", "failure_reason": "HORIZON_EXCEEDED:T4:16>12", "known_feasibility": "INFEASIBLE", "seed": 900004, "split": "smoke"}
+{"case_id": "case-00900005", "failure_category": "HORIZON_EXCEEDED", "failure_reason": "HORIZON_EXCEEDED:T4:16>12", "known_feasibility": "INFEASIBLE", "seed": 900005, "split": "smoke"}
+{"case_id": "case-00900011", "failure_category": "HARD_DEADLINE_EXCEEDED", "failure_reason": "HARD_DEADLINE_EXCEEDED:T2:3>1", "known_feasibility": "FEASIBLE", "seed": 900011, "split": "smoke"}
+{"case_id": "case-00900012", "failure_category": "HORIZON_EXCEEDED", "failure_reason": "HORIZON_EXCEEDED:T4:16>12", "known_feasibility": "INFEASIBLE", "seed": 900012, "split": "smoke"}
+{"case_id": "case-00900014", "failure_category": "HORIZON_EXCEEDED", "failure_reason": "HORIZON_EXCEEDED:T4:16>12", "known_feasibility": "INFEASIBLE", "seed": 900014, "split": "smoke"}
+{"case_id": "case-00900015", "failure_category": "HARD_DEADLINE_EXCEEDED", "failure_reason": "HARD_DEADLINE_EXCEEDED:T6:8>7", "known_feasibility": "FEASIBLE", "seed": 900015, "split": "smoke"}
+{"case_id": "case-00900021", "failure_category": "HORIZON_EXCEEDED", "failure_reason": "HORIZON_EXCEEDED:T4:16>12", "known_feasibility": "INFEASIBLE", "seed": 900021, "split": "smoke"}
+{"case_id": "case-00900024", "failure_category": "HORIZON_EXCEEDED", "failure_reason": "HORIZON_EXCEEDED:T4:16>12", "known_feasibility": "INFEASIBLE", "seed": 900024, "split": "smoke"}
+{"case_id": "case-00900027", "failure_category": "HORIZON_EXCEEDED", "failure_reason": "HORIZON_EXCEEDED:T4:16>12", "known_feasibility": "INFEASIBLE", "seed": 900027, "split": "smoke"}

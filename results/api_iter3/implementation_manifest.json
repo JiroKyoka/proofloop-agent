@@ -1,0 +1,12 @@
+{
+  "purpose": "final fixed-code iteration-3 run after boundary hardening; preliminary run retained separately",
+  "source_sha256": {
+    "src/agent_adapter.py": "7dca85c9f278363ebb5d4e582a77043e49bb9e2737286519f6b1a30f891498c2",
+    "src/api_evaluator.py": "03a12c935c5ba3e4d23b26156a5180aae7e85779972b7d8d39ec7c7c00d30dc3",
+    "src/repair_controller.py": "8ea8b12c7c6bb4fae7b8077e8c3c90157ed5acd48dec45389d377c032d7b2a25",
+    "src/api_iter3.py": "4a9afca26bd23736d50c51240daf6a577cb838405c3642dd85a68411923c50b8",
+    "tests/test_json_salvage.py": "81734d04fe9a36cbd385371afcd761f212b0995f1e757dd674a3834ec53866b3"
+  },
+  "preliminary_archive": "results/api_iter3/pre_hardening/",
+  "stress_sha256": "0573c0b4545d45eee25ce275ff409184f6379973ff43ec7b60949643e9f85a53"
+}

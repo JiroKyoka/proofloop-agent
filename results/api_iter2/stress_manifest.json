@@ -1,0 +1,436 @@
+{
+  "dataset": "API iteration 2 deterministic stress set",
+  "split": "stress",
+  "holdout": false,
+  "holdout_metrics_included": false,
+  "profile": "stress_v1",
+  "generator": "src.casegen.generate_stress_cases",
+  "seed_start": 700000,
+  "count": 36,
+  "feasible_optimal": 27,
+  "proven_infeasible": 9,
+  "unknown_budget": 0,
+  "task_count_range": [
+    9,
+    12
+  ],
+  "resource_count_range": [
+    3,
+    4
+  ],
+  "horizon_range": [
+    20,
+    24
+  ],
+  "precedence_edges": 876,
+  "mean_predecessors_per_task": 2.3175,
+  "oracle": {
+    "method": "deterministic_branch_and_bound_v1",
+    "max_nodes": 500000,
+    "time_limit_seconds": 2.0,
+    "all_labels_confirmed": true,
+    "nodes_per_case": {
+      "stress-00700000": 1,
+      "stress-00700001": 1,
+      "stress-00700002": 1,
+      "stress-00700003": 1,
+      "stress-00700004": 1,
+      "stress-00700005": 1,
+      "stress-00700006": 1,
+      "stress-00700007": 1,
+      "stress-00700008": 1,
+      "stress-00700009": 1,
+      "stress-00700010": 1,
+      "stress-00700011": 1,
+      "stress-00700012": 1,
+      "stress-00700013": 1,
+      "stress-00700014": 1,
+      "stress-00700015": 1,
+      "stress-00700016": 1,
+      "stress-00700017": 1,
+      "stress-00700018": 1,
+      "stress-00700019": 1,
+      "stress-00700020": 1,
+      "stress-00700021": 1,
+      "stress-00700022": 1,
+      "stress-00700023": 1,
+      "stress-00700024": 1,
+      "stress-00700025": 1,
+      "stress-00700026": 1,
+      "stress-00700027": 1,
+      "stress-00700028": 1,
+      "stress-00700029": 1,
+      "stress-00700030": 1,
+      "stress-00700031": 1,
+      "stress-00700032": 1,
+      "stress-00700033": 1,
+      "stress-00700034": 1,
+      "stress-00700035": 1
+    }
+  },
+  "files": {
+    "stress_cases.jsonl": "0573c0b4545d45eee25ce275ff409184f6379973ff43ec7b60949643e9f85a53"
+  },
+  "cases": [
+    {
+      "case_id": "stress-00700000",
+      "seed": 700000,
+      "oracle_status": "PROVEN_INFEASIBLE",
+      "optimal_value": null,
+      "tasks": 9,
+      "resources": 3,
+      "horizon": 24,
+      "constraints_sha256": "b1363667ee256b8f2e9176c6d9e8da9fe568caa88ea9f8bfd340f5b302452901"
+    },
+    {
+      "case_id": "stress-00700001",
+      "seed": 700001,
+      "oracle_status": "OPTIMAL",
+      "optimal_value": 156,
+      "tasks": 10,
+      "resources": 4,
+      "horizon": 20,
+      "constraints_sha256": "48b6cb53da407353d49030869e9e79cc89b62464381ee4059d2fd6eb1f4b6196"
+    },
+    {
+      "case_id": "stress-00700002",
+      "seed": 700002,
+      "oracle_status": "OPTIMAL",
+      "optimal_value": 152,
+      "tasks": 11,
+      "resources": 4,
+      "horizon": 20,
+      "constraints_sha256": "74caa2cb7bd95f887313185fc6c162aaf1be71902887be87ee6f025b91c9f317"
+    },
+    {
+      "case_id": "stress-00700003",
+      "seed": 700003,
+      "oracle_status": "OPTIMAL",
+      "optimal_value": 482,
+      "tasks": 12,
+      "resources": 3,
+      "horizon": 20,
+      "constraints_sha256": "49fcf2fcca21ff0c905ea2d727b62962ae2fb1faf66bc16a559fd34f6b9beac8"
+    },
+    {
+      "case_id": "stress-00700004",
+      "seed": 700004,
+      "oracle_status": "PROVEN_INFEASIBLE",
+      "optimal_value": null,
+      "tasks": 9,
+      "resources": 3,
+      "horizon": 24,
+      "constraints_sha256": "9169535536937d17a5550587999b74c494db75879a722799bc604e606d99059a"
+    },
+    {
+      "case_id": "stress-00700005",
+      "seed": 700005,
+      "oracle_status": "OPTIMAL",
+      "optimal_value": 301,
+      "tasks": 10,
+      "resources": 4,
+      "horizon": 20,
+      "constraints_sha256": "c93e09ca31e5ae52f0bc0921577ade5e682282bacba10fcd384cf3faf2ddf5fb"
+    },
+    {
+      "case_id": "stress-00700006",
+      "seed": 700006,
+      "oracle_status": "OPTIMAL",
+      "optimal_value": 192,
+      "tasks": 11,
+      "resources": 4,
+      "horizon": 20,
+      "constraints_sha256": "87b44e34d848e18fbae8d886d2f1cf6f0e01caf29c1d23ea508a972b179f6dc4"
+    },
+    {
+      "case_id": "stress-00700007",
+      "seed": 700007,
+      "oracle_status": "OPTIMAL",
+      "optimal_value": 512,
+      "tasks": 12,
+      "resources": 3,
+      "horizon": 20,
+      "constraints_sha256": "c02b41c72e938781294b955879a3cb4de4d87c02ebe203f0d0c4963da0861eb6"
+    },
+    {
+      "case_id": "stress-00700008",
+      "seed": 700008,
+      "oracle_status": "PROVEN_INFEASIBLE",
+      "optimal_value": null,
+      "tasks": 9,
+      "resources": 3,
+      "horizon": 24,
+      "constraints_sha256": "8642621f8e02aad1225edc79e5f8de785d5c6c94f4b08a3393d198f317be9ca8"
+    },
+    {
+      "case_id": "stress-00700009",
+      "seed": 700009,
+      "oracle_status": "OPTIMAL",
+      "optimal_value": 316,
+      "tasks": 10,
+      "resources": 4,
+      "horizon": 20,
+      "constraints_sha256": "a8265048c02d8dc348902d75d74be0b077b895e369ee4bc39be3ce24f541d1fe"
+    },
+    {
+      "case_id": "stress-00700010",
+      "seed": 700010,
+      "oracle_status": "OPTIMAL",
+      "optimal_value": 225,
+      "tasks": 11,
+      "resources": 4,
+      "horizon": 20,
+      "constraints_sha256": "6df54f4de98d2ffb67bbb3a3ae4cb610a3bab298e2b3c480116caaf3adac854f"
+    },
+    {
+      "case_id": "stress-00700011",
+      "seed": 700011,
+      "oracle_status": "OPTIMAL",
+      "optimal_value": 472,
+      "tasks": 12,
+      "resources": 3,
+      "horizon": 20,
+      "constraints_sha256": "ddd3fc0853b25fddd056ada443ce25a9008351ee7bf1257adfb05d728bb176e1"
+    },
+    {
+      "case_id": "stress-00700012",
+      "seed": 700012,
+      "oracle_status": "PROVEN_INFEASIBLE",
+      "optimal_value": null,
+      "tasks": 9,
+      "resources": 3,
+      "horizon": 24,
+      "constraints_sha256": "127fcb29ce34bb9d825b3b4b964d6919e7eda4288cae79e53196fb7ad751e383"
+    },
+    {
+      "case_id": "stress-00700013",
+      "seed": 700013,
+      "oracle_status": "OPTIMAL",
+      "optimal_value": 209,
+      "tasks": 10,
+      "resources": 4,
+      "horizon": 20,
+      "constraints_sha256": "89774797023ceeb29e57aa0d776e8999449473a40a146ab72ecb03deb21f2844"
+    },
+    {
+      "case_id": "stress-00700014",
+      "seed": 700014,
+      "oracle_status": "OPTIMAL",
+      "optimal_value": 242,
+      "tasks": 11,
+      "resources": 4,
+      "horizon": 20,
+      "constraints_sha256": "f22487b42fb2c6354914f207bf8dd8816fe20381706a698b67b0b29608c45e06"
+    },
+    {
+      "case_id": "stress-00700015",
+      "seed": 700015,
+      "oracle_status": "OPTIMAL",
+      "optimal_value": 314,
+      "tasks": 12,
+      "resources": 3,
+      "horizon": 20,
+      "constraints_sha256": "424171fa75959db48626d8e0f23713543dc5371327c6318e406cea6b7fd6eb04"
+    },
+    {
+      "case_id": "stress-00700016",
+      "seed": 700016,
+      "oracle_status": "PROVEN_INFEASIBLE",
+      "optimal_value": null,
+      "tasks": 9,
+      "resources": 3,
+      "horizon": 24,
+      "constraints_sha256": "ba0df812b10a26f7507313353e21d75f581b1d52d8c0768783074a2f008a79a0"
+    },
+    {
+      "case_id": "stress-00700017",
+      "seed": 700017,
+      "oracle_status": "OPTIMAL",
+      "optimal_value": 165,
+      "tasks": 10,
+      "resources": 4,
+      "horizon": 20,
+      "constraints_sha256": "cb920ca90fec4347839ef7a91465be49ca00b25f16c3e2c705b0b46885404cb3"
+    },
+    {
+      "case_id": "stress-00700018",
+      "seed": 700018,
+      "oracle_status": "OPTIMAL",
+      "optimal_value": 239,
+      "tasks": 11,
+      "resources": 4,
+      "horizon": 20,
+      "constraints_sha256": "924b21d2bd93bbf06709c9f0b19ee732de61b9c50ce7762f89da9be9e1db14a3"
+    },
+    {
+      "case_id": "stress-00700019",
+      "seed": 700019,
+      "oracle_status": "OPTIMAL",
+      "optimal_value": 412,
+      "tasks": 12,
+      "resources": 3,
+      "horizon": 20,
+      "constraints_sha256": "bd083ae62dc48c58e927937f9ce1f9586da5c24626f5085382c0406ac6b81109"
+    },
+    {
+      "case_id": "stress-00700020",
+      "seed": 700020,
+      "oracle_status": "PROVEN_INFEASIBLE",
+      "optimal_value": null,
+      "tasks": 9,
+      "resources": 3,
+      "horizon": 24,
+      "constraints_sha256": "b6b257d57e5e4af3fff544bd74b7d824df0bb88db34719fcd9fbec46d7a6659f"
+    },
+    {
+      "case_id": "stress-00700021",
+      "seed": 700021,
+      "oracle_status": "OPTIMAL",
+      "optimal_value": 252,
+      "tasks": 10,
+      "resources": 4,
+      "horizon": 20,
+      "constraints_sha256": "5e554e6b4daf7f33d6e073edd2627a1f3d8c983e57fe8b56a95836cce614e591"
+    },
+    {
+      "case_id": "stress-00700022",
+      "seed": 700022,
+      "oracle_status": "OPTIMAL",
+      "optimal_value": 226,
+      "tasks": 11,
+      "resources": 4,
+      "horizon": 20,
+      "constraints_sha256": "969aa272cbf306bad0140e68ab29a7499740affa34e3e56606ac5fe1d39e8f85"
+    },
+    {
+      "case_id": "stress-00700023",
+      "seed": 700023,
+      "oracle_status": "OPTIMAL",
+      "optimal_value": 448,
+      "tasks": 12,
+      "resources": 3,
+      "horizon": 20,
+      "constraints_sha256": "c154936778af04cc6cdc1a365f6a0f0aaf62992edebf27390fda814396e51dd2"
+    },
+    {
+      "case_id": "stress-00700024",
+      "seed": 700024,
+      "oracle_status": "PROVEN_INFEASIBLE",
+      "optimal_value": null,
+      "tasks": 9,
+      "resources": 3,
+      "horizon": 24,
+      "constraints_sha256": "fe937f195d0930fb78400b400ec82e9c2296915218e54b251e35fc93042ed2b2"
+    },
+    {
+      "case_id": "stress-00700025",
+      "seed": 700025,
+      "oracle_status": "OPTIMAL",
+      "optimal_value": 276,
+      "tasks": 10,
+      "resources": 4,
+      "horizon": 20,
+      "constraints_sha256": "8edf584e7305e1da0d9906a6e5db5e3523f280be406365ed597c9f101c7a69c7"
+    },
+    {
+      "case_id": "stress-00700026",
+      "seed": 700026,
+      "oracle_status": "OPTIMAL",
+      "optimal_value": 285,
+      "tasks": 11,
+      "resources": 4,
+      "horizon": 20,
+      "constraints_sha256": "c533e63715aaacb6312f0602aa797a4d5c1e21a6ab638a022435b49103c1c77a"
+    },
+    {
+      "case_id": "stress-00700027",
+      "seed": 700027,
+      "oracle_status": "OPTIMAL",
+      "optimal_value": 327,
+      "tasks": 12,
+      "resources": 3,
+      "horizon": 20,
+      "constraints_sha256": "e9108b12c5aa3e49b9d3f810db92f6aeb4ee997683fdc0f245029741c26a8d92"
+    },
+    {
+      "case_id": "stress-00700028",
+      "seed": 700028,
+      "oracle_status": "PROVEN_INFEASIBLE",
+      "optimal_value": null,
+      "tasks": 9,
+      "resources": 3,
+      "horizon": 24,
+      "constraints_sha256": "75c42caf26e03cc8534c010fa76ac0f4c775cee4d60febd86f2c918b8f7382ee"
+    },
+    {
+      "case_id": "stress-00700029",
+      "seed": 700029,
+      "oracle_status": "OPTIMAL",
+      "optimal_value": 260,
+      "tasks": 10,
+      "resources": 4,
+      "horizon": 20,
+      "constraints_sha256": "2be3db17ad4d45516f2a304dd167af6ad27a0261800c8ae58374d30b493cf1ae"
+    },
+    {
+      "case_id": "stress-00700030",
+      "seed": 700030,
+      "oracle_status": "OPTIMAL",
+      "optimal_value": 292,
+      "tasks": 11,
+      "resources": 4,
+      "horizon": 20,
+      "constraints_sha256": "d4a67bbb790a45e19b1d41dd24b6544dd98aa042c689156d29482a270e9bd6d0"
+    },
+    {
+      "case_id": "stress-00700031",
+      "seed": 700031,
+      "oracle_status": "OPTIMAL",
+      "optimal_value": 452,
+      "tasks": 12,
+      "resources": 3,
+      "horizon": 20,
+      "constraints_sha256": "a7848afbf9ea6445ee5db7e713c8e908d14adeec8839bfc6ea78bf2044e4727b"
+    },
+    {
+      "case_id": "stress-00700032",
+      "seed": 700032,
+      "oracle_status": "PROVEN_INFEASIBLE",
+      "optimal_value": null,
+      "tasks": 9,
+      "resources": 3,
+      "horizon": 24,
+      "constraints_sha256": "1517798c77350d55dcf9cff68c02f068c8872e2958b689255f3bd3ba175c7f47"
+    },
+    {
+      "case_id": "stress-00700033",
+      "seed": 700033,
+      "oracle_status": "OPTIMAL",
+      "optimal_value": 287,
+      "tasks": 10,
+      "resources": 4,
+      "horizon": 20,
+      "constraints_sha256": "e258930a339baa75eef51ffd699faa76aa626d27c8e16344ea0d0d7e254d06af"
+    },
+    {
+      "case_id": "stress-00700034",
+      "seed": 700034,
+      "oracle_status": "OPTIMAL",
+      "optimal_value": 357,
+      "tasks": 11,
+      "resources": 4,
+      "horizon": 20,
+      "constraints_sha256": "cec6118a86c16d9ee7b665bacfe1fd7601e63ba4bb801635a8c50a7bf66f61ff"
+    },
+    {
+      "case_id": "stress-00700035",
+      "seed": 700035,
+      "oracle_status": "OPTIMAL",
+      "optimal_value": 313,
+      "tasks": 12,
+      "resources": 3,
+      "horizon": 20,
+      "constraints_sha256": "a37875f0b2136bb53b5ff3ab972da5e6fe840002c4bbdee87736a0b4e8b160f7"
+    }
+  ]
+}

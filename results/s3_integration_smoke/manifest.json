@@ -1,0 +1,52 @@
+{
+  "canonical_cases": 12,
+  "elapsed_seconds": 2.0254628630000298,
+  "environment_constraint": "1.5 CPU cores / 6GB / no GPU",
+  "error_rates": [
+    0.0,
+    0.1,
+    0.25
+  ],
+  "evaluated_constraints_sha256": "2863f00395b0883ad60524ad04b074fec85fe3ddeeb2eee2481de3c47743aee6",
+  "evaluation_version": "offline-s3-v1",
+  "execution": "single_process_sequential",
+  "holdout_repeats": 1,
+  "input_path": "examples/cases_1200.jsonl",
+  "input_sha256": "b92be7517b7a7a6d3748d14f6d30a5fa9e672c32a752f2f9daf7bac36fc89f3c",
+  "max_nodes": 500000,
+  "max_repairs": 2,
+  "metric_rules": {
+    "first_final_pass": "valid source-checked plan or correct proven-infeasible decision; B0 cannot prove infeasibility",
+    "objective_gap": "valid plans with OPTIMAL oracle only; missing denominator reported",
+    "parsing": "initial parse micro-F1 over typed field facts; B0 canonical-input upper bound; multiset duplicates penalized",
+    "tokens": "unavailable for mock; null rather than fabricated API cost"
+  },
+  "mode": "mock_driven_not_real_model",
+  "oracle_counts": {
+    "OPTIMAL": 10,
+    "PROVEN_INFEASIBLE": 2
+  },
+  "peak_rss_kib": 30496,
+  "primary_mock_error_rate": 0.25,
+  "prompt_version": "scheduling-constraints-v1",
+  "python": "3.12.3",
+  "real_api_calls": 0,
+  "repair_success_rate": 0.75,
+  "row_count": 252,
+  "run_seed": 0,
+  "skill_snapshot": {
+    "manifest_version": "b92be7517b7a7a6d3748d14f6d30a5fa9e672c32a752f2f9daf7bac36fc89f3c",
+    "sha256": "f8f489f2f957d84161b29125566c8723c991dd2353963407bc121a01c4323ac3",
+    "skills": [],
+    "version": 1
+  },
+  "split_counts": {
+    "development": 4,
+    "holdout": 6,
+    "validation": 2
+  },
+  "summary_count": 21,
+  "time_limit_seconds": 2.0,
+  "utterances": 36,
+  "validation_repeats": 3
+}

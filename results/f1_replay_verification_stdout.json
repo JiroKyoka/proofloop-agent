@@ -1,0 +1,1 @@
+{"artifacts_compared": 13, "costs": {"reference": {"elapsed_seconds": 176.097428558, "peak_rss_kib": 141080, "real_api_calls": 0}, "replay": {"elapsed_seconds": 172.5327905080003, "peak_rss_kib": 140988, "real_api_calls": 0}}, "different_records": 2, "out": "results/f1_replay_verification.json", "status": "failed"}

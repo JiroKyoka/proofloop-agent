@@ -1,0 +1,41 @@
+# Local credentials and environments (keep the empty public example).
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+
+# Python caches, packaging, test/coverage output.
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+build/
+dist/
+*.egg-info/
+
+# Editor, OS and temporary files.
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+*.tmp
+*.log
+.mutation-*/
+.scan-test-*/
+.s4-test-tmp/
+
+# Large local assets; evaluated synthetic examples/results stay visible.
+data/
+*.pt
+*.bin
+*.safetensors

@@ -1,0 +1,14 @@
+{
+  "purpose": "connectivity_only_not_model_evaluation",
+  "network_attempts": 1,
+  "error": null,
+  "schema_valid": true,
+  "calls": [
+    {
+      "model": "gpt-6.1-sol",
+      "elapsed_seconds": 15.068393700000343,
+      "input_tokens": 3984,
+      "output_tokens": 269
+    }
+  ]
+}

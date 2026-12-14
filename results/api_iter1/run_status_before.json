@@ -1,0 +1,12 @@
+{
+  "phase": "before",
+  "blocked": false,
+  "reason": null,
+  "newly_completed": 1080,
+  "total_completed": 1080,
+  "pending_at_stop": 0,
+  "planned": 1080,
+  "workers": 8,
+  "retry_limit": 2,
+  "prompt_version": "scheduling-constraints-v1"
+}

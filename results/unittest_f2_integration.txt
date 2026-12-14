@@ -1,0 +1,14 @@
+test_full_tiny_run_freezes_before_holdout_and_never_learns_from_it (tests.test_evaluator.DatasetBoundaryTests.test_full_tiny_run_freezes_before_holdout_and_never_learns_from_it) ... ok
+test_identity_independent_duplicate_is_rejected_across_splits (tests.test_evaluator.DatasetBoundaryTests.test_identity_independent_duplicate_is_rejected_across_splits) ... ok
+test_manifest_split_and_duplicates_are_rejected (tests.test_evaluator.DatasetBoundaryTests.test_manifest_split_and_duplicates_are_rejected) ... ok
+test_pairing_rejects_different_utterances (tests.test_evaluator.DatasetBoundaryTests.test_pairing_rejects_different_utterances) ... ok
+test_zero_validation_gap_completes_without_skill_promotion (tests.test_evaluator.DatasetBoundaryTests.test_zero_validation_gap_completes_without_skill_promotion) ... ok
+test_bool_does_not_equal_integer_and_omitted_empty_relation_detected (tests.test_evaluator.ParsingMetricTests.test_bool_does_not_equal_integer_and_omitted_empty_relation_detected) ... ok
+test_error_counts_are_fact_level_and_duplicate_sensitive (tests.test_evaluator.ParsingMetricTests.test_error_counts_are_fact_level_and_duplicate_sensitive) ... ok
+test_identity_and_nullable_optional_field_equivalence (tests.test_evaluator.ParsingMetricTests.test_identity_and_nullable_optional_field_equivalence) ... ok
+test_scalar_relation_fields_do_not_match_single_item_lists (tests.test_evaluator.ParsingMetricTests.test_scalar_relation_fields_do_not_match_single_item_lists) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 1.910s
+
+OK

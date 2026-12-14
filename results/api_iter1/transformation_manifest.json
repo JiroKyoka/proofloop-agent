@@ -1,0 +1,3401 @@
+{
+  "dataset": "registered 36-case API baseline holdout subset",
+  "source_input": "examples/cases_s3_final_1200.jsonl",
+  "source_cases": 36,
+  "feasible": 28,
+  "infeasible": 8,
+  "fixed_transform_seed": 20261213,
+  "minutes_per_slot": 5,
+  "all_semantic_equivalence_checks_passed": true,
+  "cases": [
+    {
+      "case_id": "case-00200007",
+      "seed": 200007,
+      "transform_seed": 20261213,
+      "source_constraints_sha256": "ca26e3f4df620c7fc04be7339e779e2321cd914e4ba33ba13285c3c08ed36560",
+      "hard_text_sha256": "1a029b721e0ec565b121fc967c5f3fe041d84590dd01e044ba9ef0da008b12dc",
+      "transforms": [
+        "synonym_paraphrase",
+        "information_reordering",
+        "explicitly_marked_distractor",
+        "implicit_precedence",
+        "five_minute_unit_conversion",
+        "mixed_number_formats"
+      ],
+      "task_order": [
+        "T2",
+        "T4",
+        "T5",
+        "T6",
+        "T8",
+        "T3",
+        "T1",
+        "T7"
+      ],
+      "dependency_edges_in_text": [
+        "T1>T4",
+        "T2>T5",
+        "T3>T6",
+        "T4>T7",
+        "T5>T8"
+      ],
+      "time_conversion_minutes_per_slot": 5,
+      "numeric_mapping": [
+        {
+          "task_id": "T2",
+          "duration_slots": 2,
+          "duration_minutes": 10,
+          "due_slots": 4,
+          "due_minutes": 20,
+          "hard_deadline_slots": null,
+          "hard_deadline_minutes": null,
+          "weight": 1
+        },
+        {
+          "task_id": "T4",
+          "duration_slots": 1,
+          "duration_minutes": 5,
+          "due_slots": 2,
+          "due_minutes": 10,
+          "hard_deadline_slots": null,
+          "hard_deadline_minutes": null,
+          "weight": 4
+        },
+        {
+          "task_id": "T5",
+          "duration_slots": 1,
+          "duration_minutes": 5,
+          "due_slots": 8,
+          "due_minutes": 40,
+          "hard_deadline_slots": null,
+          "hard_deadline_minutes": null,
+          "weight": 5
+        },
+        {
+          "task_id": "T6",
+          "duration_slots": 1,
+          "duration_minutes": 5,
+          "due_slots": 10,
+          "due_minutes": 50,
+          "hard_deadline_slots": null,
+          "hard_deadline_minutes": null,
+          "weight": 1
+        },
+        {
+          "task_id": "T8",
+          "duration_slots": 1,
+          "duration_minutes": 5,
+          "due_slots": 2,
+          "due_minutes": 10,
+          "hard_deadline_slots": null,
+          "hard_deadline_minutes": null,
+          "weight": 5
+        },
+        {
+          "task_id": "T3",
+          "duration_slots": 2,
+          "duration_minutes": 10,
+          "due_slots": 2,
+          "due_minutes": 10,
+          "hard_deadline_slots": null,
+          "hard_deadline_minutes": null,
+          "weight": 2
+        },
+        {
+          "task_id": "T1",
+          "duration_slots": 2,
+          "duration_minutes": 10,
+          "due_slots": 8,
+          "due_minutes": 40,
+          "hard_deadline_slots": 9,
+          "hard_deadline_minutes": 45,
+          "weight": 1
+        },
+        {
+          "task_id": "T7",
+          "duration_slots": 1,
+          "duration_minutes": 5,
+          "due_slots": 3,
+          "due_minutes": 15,
+          "hard_deadline_slots": null,
+          "hard_deadline_minutes": null,
+          "weight": 5
+        }
+      ],
+      "semantic_equivalence_verified": true,
+      "verification": "source constraint snapshot and SHA-256 unchanged; all time conversions round-trip; every predecessor edge represented once"
+    },
+    {
+      "case_id": "case-00200051",
+      "seed": 200051,
+      "transform_seed": 20261213,
+      "source_constraints_sha256": "658233698e4bb5c701ae9929243aa1d391939dcaaff8d1b21885d3aceddb7c11",
+      "hard_text_sha256": "327df0dddf582630864bcdb194d3cdafa0537f6dde9d0c120954afd50b46e0e2",
+      "transforms": [
+        "synonym_paraphrase",
+        "information_reordering",
+        "explicitly_marked_distractor",
+        "implicit_precedence",
+        "five_minute_unit_conversion",
+        "mixed_number_formats"
+      ],
+      "task_order": [
+        "T1",
+        "T2",
+        "T5",
+        "T4",
+        "T3"
+      ],
+      "dependency_edges_in_text": [
+        "T1>T2",
+        "T2>T3",
+        "T3>T4",
+        "T4>T5"
+      ],
+      "time_conversion_minutes_per_slot": 5,
+      "numeric_mapping": [
+        {
+          "task_id": "T1",
+          "duration_slots": 4,
+          "duration_minutes": 20,
+          "due_slots": 12,
+          "due_minutes": 60,
+          "hard_deadline_slots": null,
+          "hard_deadline_minutes": null,
+          "weight": 4
+        },
+        {
+          "task_id": "T2",
+          "duration_slots": 4,
+          "duration_minutes": 20,
+          "due_slots": 12,
+          "due_minutes": 60,
+          "hard_deadline_slots": null,
+          "hard_deadline_minutes": null,
+          "weight": 2
+        },
+        {
+          "task_id": "T5",
+          "duration_slots": 4,
+          "duration_minutes": 20,
+          "due_slots": 4,
+          "due_minutes": 20,
+          "hard_deadline_slots": null,
+          "hard_deadline_minutes": null,
+          "weight": 4
+        },
+        {
+          "task_id": "T4",
+          "duration_slots": 4,
+          "duration_minutes": 20,
+          "due_slots": 8,
+          "due_minutes": 40,
+          "hard_deadline_slots": null,
+          "hard_deadline_minutes": null,
+          "weight": 5
+        },
+        {
+          "task_id": "T3",
+          "duration_slots": 4,
+          "duration_minutes": 20,
+          "due_slots": 12,
+          "due_minutes": 60,
+          "hard_deadline_slots": null,
+          "hard_deadline_minutes": null,
+          "weight": 2
+        }
+      ],
+      "semantic_equivalence_verified": true,
+      "verification": "source constraint snapshot and SHA-256 unchanged; all time conversions round-trip; every predecessor edge represented once"
+    },
+    {
+      "case_id": "case-00200109",
+      "seed": 200109,
+      "transform_seed": 20261213,
+      "source_constraints_sha256": "b4c2e9c5d4eb46dab4b8fce7e44d09de4be597ad22ebc43864d77f845d18b819",
+      "hard_text_sha256": "94db693b8c9d291c356e1b88399becc160f00fecb913e5a1c5d69e2ad1572346",
+      "transforms": [
+        "synonym_paraphrase",
+        "information_reordering",
+        "explicitly_marked_distractor",
+        "implicit_precedence",
+        "five_minute_unit_conversion",
+        "mixed_number_formats"
+      ],
+      "task_order": [
+        "T2",
+        "T6",
+        "T4",
+        "T3",
+        "T1",
+        "T5"
+      ],
+      "dependency_edges_in_text": [
+        "T1>T3",
+        "T2>T4",
+        "T3>T5",
+        "T4>T6"
+      ],
+      "time_conversion_minutes_per_slot": 5,
+      "numeric_mapping": [
+        {
+          "task_id": "T2",
+          "duration_slots": 2,
+          "duration_minutes": 10,
+          "due_slots": 6,
+          "due_minutes": 30,
+          "hard_deadline_slots": null,
+          "hard_deadline_minutes": null,
+          "weight": 4
+        },
+        {
+          "task_id": "T6",
+          "duration_slots": 2,
+          "duration_minutes": 10,
+          "due_slots": 6,
+          "due_minutes": 30,
+          "hard_deadline_slots": null,
+          "hard_deadline_minutes": null,
+          "weight": 1
+        },
+        {
+          "task_id": "T4",
+          "duration_slots": 2,
+          "duration_minutes": 10,
+          "due_slots": 10,
+          "due_minutes": 50,
+          "hard_deadline_slots": 6,
+          "hard_deadline_minutes": 30,
+          "weight": 5
+        },
+        {
+          "task_id": "T3",
+          "duration_slots": 2,
+          "duration_minutes": 10,
+          "due_slots": 3,
+          "due_minutes": 15,
+          "hard_deadline_slots": null,
+          "hard_deadline_minutes": null,
+          "weight": 1
+        },
+        {
+          "task_id": "T1",
+          "duration_slots": 1,
+          "duration_minutes": 5,
+          "due_slots": 2,
+          "due_minutes": 10,
+          "hard_deadline_slots": null,
+          "hard_deadline_minutes": null,
+          "weight": 5
+        },
+        {
+          "task_id": "T5",
+          "duration_slots": 2,
+          "duration_minutes": 10,
+          "due_slots": 10,
+          "due_minutes": 50,
+          "hard_deadline_slots": null,
+          "hard_deadline_minutes": null,
+          "weight": 2
+        }
+      ],
+      "semantic_equivalence_verified": true,
+      "verification": "source constraint snapshot and SHA-256 unchanged; all time conversions round-trip; every predecessor edge represented once"
+    },
+    {
+      "case_id": "case-00200135",
+      "seed": 200135,
+      "transform_seed": 20261213,
+      "source_constraints_sha256": "e414d02bcbe842f8f88c21f39371f188cd7053d977f73b1469739834e921030c",
+      "hard_text_sha256": "ed4fa477274229e05d69224a32711cbbaa0572d01ddc5cda6355680297188088",
+      "transforms": [
+        "synonym_paraphrase",
+        "information_reordering",
+        "explicitly_marked_distractor",
+        "implicit_precedence",
+        "five_minute_unit_conversion",
+        "mixed_number_formats"
+      ],
+      "task_order": [
+        "T3",
+        "T2",
+        "T4",
+        "T1"
+      ],
+      "dependency_edges_in_text": [
+        "T1>T3",
+        "T2>T4"
+      ],
+      "time_conversion_minutes_per_slot": 5,
+      "numeric_mapping": [
+        {
+          "task_id": "T3",
+          "duration_slots": 1,
+          "duration_minutes": 5,
+          "due_slots": 11,
+          "due_minutes": 55,
+          "hard_deadline_slots": 6,
+          "hard_deadline_minutes": 30,
+          "weight": 5
+        },
+        {
+          "task_id": "T2",
+          "duration_slots": 2,
+          "duration_minutes": 10,
+          "due_slots": 8,
+          "due_minutes": 40,
+          "hard_deadline_slots": null,
+          "hard_deadline_minutes": null,
+          "weight": 4
+        },
+        {
+          "task_id": "T4",
+          "duration_slots": 1,
+          "duration_minutes": 5,
+          "due_slots": 10,
+          "due_minutes": 50,
+          "hard_deadline_slots": 11,
+          "hard_deadline_minutes": 55,
+          "weight": 5
+        },
+        {
+          "task_id": "T1",
+          "duration_slots": 2,
+          "duration_minutes": 10,
+          "due_slots": 10,
+          "due_minutes": 50,
+          "hard_deadline_slots": null,
+          "hard_deadline_minutes": null,
+          "weight": 5
+        }
+      ],
+      "semantic_equivalence_verified": true,
+      "verification": "source constraint snapshot and SHA-256 unchanged; all time conversions round-trip; every predecessor edge represented once"
+    },
+    {
+      "case_id": "case-00200147",
+      "seed": 200147,
+      "transform_seed": 20261213,
+      "source_constraints_sha256": "27860d06ffde22bd679e7ee7917377b2606c427cb7b08536055a13c37d74597e",
+      "hard_text_sha256": "b5a341ed2dda3b054df8fb37655f288dcf3b3de3111c23e37a53b80dff7f8444",
+      "transforms": [
+        "synonym_paraphrase",
+        "information_reordering",
+        "explicitly_marked_distractor",
+        "implicit_precedence",
+        "five_minute_unit_conversion",
+        "mixed_number_formats"
+      ],
+      "task_order": [
+        "T1",
+        "T3",
+        "T6",
+        "T2",
+        "T5",
+        "T4"
+      ],
+      "dependency_edges_in_text": [
+        "T1>T2",
+        "T2>T3",
+        "T3>T4",
+        "T4>T5",
+        "T5>T6"
+      ],
+      "time_conversion_minutes_per_slot": 5,
+      "numeric_mapping": [
+        {
+          "task_id": "T1",
+          "duration_slots": 4,
+          "duration_minutes": 20,
+          "due_slots": 4,
+          "due_minutes": 20,
+          "hard_deadline_slots": null,
+          "hard_deadline_minutes": null,
+          "weight": 5
+        },
+        {
+          "task_id": "T3",
+          "duration_slots": 4,
+          "duration_minutes": 20,
+          "due_slots": 4,
+          "due_minutes": 20,
+          "hard_deadline_slots": null,
+          "hard_deadline_minutes": null,
+          "weight": 3
+        },
+        {
+          "task_id": "T6",
+          "duration_slots": 4,
+          "duration_minutes": 20,
+          "due_slots": 8,
+          "due_minutes": 40,
+          "hard_deadline_slots": null,
+          "hard_deadline_minutes": null,
+          "weight": 3
+        },
+        {
+          "task_id": "T2",
+          "duration_slots": 4,
+          "duration_minutes": 20,
+          "due_slots": 4,
+          "due_minutes": 20,
+          "hard_deadline_slots": null,
+          "hard_deadline_minutes": null,
+          "weight": 2
+        },
+        {
+          "task_id": "T5",
+          "duration_slots": 4,
+          "duration_minutes": 20,
+          "due_slots": 4,
+          "due_minutes": 20,
+          "hard_deadline_slots": null,
+          "hard_deadline_minutes": null,
+          "weight": 2
+        },
+        {
+          "task_id": "T4",
+          "duration_slots": 4,
+          "duration_minutes": 20,
+          "due_slots": 12,
+          "due_minutes": 60,
+          "hard_deadline_slots": null,
+          "hard_deadline_minutes": null,
+          "weight": 2
+        }
+      ],
+      "semantic_equivalence_verified": true,
+      "verification": "source constraint snapshot and SHA-256 unchanged; all time conversions round-trip; every predecessor edge represented once"
+    },
+    {
+      "case_id": "case-00200163",
+      "seed": 200163,
+      "transform_seed": 20261213,
+      "source_constraints_sha256": "b5e07d303929395008b56261128a8bc0934b0b244753748c3b5e726f68193ce3",
+      "hard_text_sha256": "112dff261fe59e0eca6577f5f2a9e6d54e4743ab6949c8492ed4e4feb4b88b82",
+      "transforms": [
+        "synonym_paraphrase",
+        "information_reordering",
+        "explicitly_marked_distractor",
+        "implicit_precedence",
+        "five_minute_unit_conversion",
+        "mixed_number_formats"
+      ],
+      "task_order": [
+        "T5",
+        "T2",
+        "T4",
+        "T1",
+        "T3"
+      ],
+      "dependency_edges_in_text": [
+        "T1>T5"
+      ],
+      "time_conversion_minutes_per_slot": 5,
+      "numeric_mapping": [
+        {
+          "task_id": "T5",
+          "duration_slots": 1,
+          "duration_minutes": 5,
+          "due_slots": 2,
+          "due_minutes": 10,
+          "hard_deadline_slots": null,
+          "hard_deadline_minutes": null,
+          "weight": 4
+        },
+        {
+          "task_id": "T2",
+          "duration_slots": 2,
+          "duration_minutes": 10,
+          "due_slots": 12,
+          "due_minutes": 60,
+          "hard_deadline_slots": null,
+          "hard_deadline_minutes": null,
+          "weight": 2
+        },
+        {
+          "task_id": "T4",
+          "duration_slots": 1,
+          "duration_minutes": 5,
+          "due_slots": 2,
+          "due_minutes": 10,
+          "hard_deadline_slots": null,
+          "hard_deadline_minutes": null,
+          "weight": 4
+        },
+        {
+          "task_id": "T1",
+          "duration_slots": 2,
+          "duration_minutes": 10,
+          "due_slots": 2,
+          "due_minutes": 10,
+          "hard_deadline_slots": 8,
+          "hard_deadline_minutes": 40,
+          "weight": 3
+        },
+        {
+          "task_id": "T3",
+          "duration_slots": 1,
+          "duration_minutes": 5,
+          "due_slots": 2,
+          "due_minutes": 10,
+          "hard_deadline_slots": 8,
+          "hard_deadline_minutes": 40,
+          "weight": 5
+        }
+      ],
+      "semantic_equivalence_verified": true,
+      "verification": "source constraint snapshot and SHA-256 unchanged; all time conversions round-trip; every predecessor edge represented once"
+    },
+    {
+      "case_id": "case-00200229",
+      "seed": 200229,
+      "transform_seed": 20261213,
+      "source_constraints_sha256": "999ea3f92f4aee1d5db561753139d7d6ac57bf49c6b4ed8c90969a9bcbec12d0",
+      "hard_text_sha256": "555c2ed2c35030887fcaeac0959e9db294a7bf964757a55f129bcde51337bbd1",
+      "transforms": [
+        "synonym_paraphrase",
+        "information_reordering",
+        "explicitly_marked_distractor",
+        "implicit_precedence",
+        "five_minute_unit_conversion",
+        "mixed_number_formats"
+      ],
+      "task_order": [
+        "T1",
+        "T2",
+        "T6",
+        "T7",
+        "T3",
+        "T4",
+        "T5",
+        "T8"
+      ],
+      "dependency_edges_in_text": [
+        "T1>T4",
+        "T2>T6",
+        "T3>T7",
+        "T4>T5",
+        "T5>T8"
+      ],
+      "time_conversion_minutes_per_slot": 5,
+      "numeric_mapping": [
+        {
+          "task_id": "T1",
+          "duration_slots": 1,
+          "duration_minutes": 5,
+          "due_slots": 3,
+          "due_minutes": 15,
+          "hard_deadline_slots": 11,
+          "hard_deadline_minutes": 55,
+          "weight": 4
+        },
+        {
+          "task_id": "T2",
+          "duration_slots": 2,
+          "duration_minutes": 10,
+          "due_slots": 11,
+          "due_minutes": 55,
+          "hard_deadline_slots": null,
+          "hard_deadline_minutes": null,
+          "weight": 5
+        },
+        {
+          "task_id": "T6",
+          "duration_slots": 2,
+          "duration_minutes": 10,
+          "due_slots": 9,
+          "due_minutes": 45,
+          "hard_deadline_slots": null,
+          "hard_deadline_minutes": null,
+          "weight": 1
+        },
+        {
+          "task_id": "T7",
+          "duration_slots": 1,
+          "duration_minutes": 5,
+          "due_slots": 8,
+          "due_minutes": 40,
+          "hard_deadline_slots": null,
+          "hard_deadline_minutes": null,
+          "weight": 2
+        },
+        {
+          "task_id": "T3",
+          "duration_slots": 2,
+          "duration_minutes": 10,
+          "due_slots": 2,
+          "due_minutes": 10,
+          "hard_deadline_slots": 10,
+          "hard_deadline_minutes": 50,
+          "weight": 1
+        },
+        {
+          "task_id": "T4",
+          "duration_slots": 1,
+          "duration_minutes": 5,
+          "due_slots": 5,
+          "due_minutes": 25,
+          "hard_deadline_slots": null,
+          "hard_deadline_minutes": null,
+          "weight": 4
+        },
+        {
+          "task_id": "T5",
+          "duration_slots": 1,
+          "duration_minutes": 5,
+          "due_slots": 4,
+          "due_minutes": 20,
+          "hard_deadline_slots": null,
+          "hard_deadline_minutes": null,
+          "weight": 4
+        },
+        {
+          "task_id": "T8",
+          "duration_slots": 2,
+          "duration_minutes": 10,
+          "due_slots": 11,
+          "due_minutes": 55,
+          "hard_deadline_slots": null,
+          "hard_deadline_minutes": null,
+          "weight": 5
+        }
+      ],
+      "semantic_equivalence_verified": true,
+      "verification": "source constraint snapshot and SHA-256 unchanged; all time conversions round-trip; every predecessor edge represented once"
+    },
+    {
+      "case_id": "case-00200350",
+      "seed": 200350,
+      "transform_seed": 20261213,
+      "source_constraints_sha256": "6374ea03b74b375730ef7f4685df42172110facd55f0b6fb415e7f5bd7c14efb",
+      "hard_text_sha256": "4eccb0ae1638ad5906f014f3c303656959734ad7c99e77d5d75b92eb29db5e56",
+      "transforms": [
+        "synonym_paraphrase",
+        "information_reordering",
+        "explicitly_marked_distractor",
+        "implicit_precedence",
+        "five_minute_unit_conversion",
+        "mixed_number_formats"
+      ],
+      "task_order": [
+        "T3",
+        "T4",
+        "T2",
+        "T1",
+        "T5"
+      ],
+      "dependency_edges_in_text": [
+        "T1>T4",
+        "T3>T5"
+      ],
+      "time_conversion_minutes_per_slot": 5,
+      "numeric_mapping": [
+        {
+          "task_id": "T3",
+          "duration_slots": 1,
+          "duration_minutes": 5,
+          "due_slots": 8,
+          "due_minutes": 40,
+          "hard_deadline_slots": null,
+          "hard_deadline_minutes": null,
+          "weight": 2
+        },
+        {
+          "task_id": "T4",
+          "duration_slots": 1,
+          "duration_minutes": 5,
+          "due_slots": 10,
+          "due_minutes": 50,
+          "hard_deadline_slots": 9,
+          "hard_deadline_minutes": 45,
+          "weight": 1
+        },
+        {
+          "task_id": "T2",
+          "duration_slots": 2,
+          "duration_minutes": 10,
+          "due_slots": 8,
+          "due_minutes": 40,
+          "hard_deadline_slots": null,
+          "hard_deadline_minutes": null,
+          "weight": 5
+        },
+        {
+          "task_id": "T1",
+          "duration_slots": 1,
+          "duration_minutes": 5,
+          "due_slots": 2,
+          "due_minutes": 10,
+          "hard_deadline_slots": null,
+          "hard_deadline_minutes": null,
+          "weight": 5
+        },
+        {
+          "task_id": "T5",
+          "duration_slots": 2,
+          "duration_minutes": 10,
+          "due_slots": 2,
+          "due_minutes": 10,
+          "hard_deadline_slots": null,
+          "hard_deadline_minutes": null,
+          "weight": 4
+        }
+      ],
+      "semantic_equivalence_verified": true,
+      "verification": "source constraint snapshot and SHA-256 unchanged; all time conversions round-trip; every predecessor edge represented once"
+    },
+    {
+      "case_id": "case-00200374",
+      "seed": 200374,
+      "transform_seed": 20261213,
+      "source_constraints_sha256": "46d3e1ddbcbb5ff8e2cf26dd070cdb9bcb2bb4a2d2e6ad84c695ffb8ad1b4ff8",
+      "hard_text_sha256": "8a40c933e18cbe89461cd017046db9db68a8810c26f9d6a4a5ffd61f1b1b5616",
+      "transforms": [
+        "synonym_paraphrase",
+        "information_reordering",
+        "explicitly_marked_distractor",
+        "implicit_precedence",
+        "five_minute_unit_conversion",
+        "mixed_number_formats"
+      ],
+      "task_order": [
+        "T3",
+        "T5",
+        "T2",
+        "T1",
+        "T6",
+        "T4"
+      ],
+      "dependency_edges_in_text": [
+        "T1>T4",
+        "T2>T5",
+        "T3>T6"
+      ],
+      "time_conversion_minutes_per_slot": 5,
+      "numeric_mapping": [
+        {
+          "task_id": "T3",
+          "duration_slots": 1,
+          "duration_minutes": 5,
+          "due_slots": 8,
+          "due_minutes": 40,
+          "hard_deadline_slots": null,
+          "hard_deadline_minutes": null,
+          "weight": 3
+        },
+        {
+          "task_id": "T5",
+          "duration_slots": 2,
+          "duration_minutes": 10,
+          "due_slots": 2,
+          "due_minutes": 10,
+          "hard_deadline_slots": null,
+          "hard_deadline_minutes": null,
+          "weight": 3
+        },
+        {
+          "task_id": "T2",
+          "duration_slots": 1,
+          "duration_minutes": 5,
+          "due_slots": 10,
+          "due_minutes": 50,
+          "hard_deadline_slots": null,
+          "hard_deadline_minutes": null,
+          "weight": 5
+        },
+        {
+          "task_id": "T1",
+          "duration_slots": 1,
+          "duration_minutes": 5,
+          "due_slots": 12,
+          "due_minutes": 60,
+          "hard_deadline_slots": null,
+          "hard_deadline_minutes": null,
+          "weight": 1
+        },
+        {
+          "task_id": "T6",
+          "duration_slots": 2,
+          "duration_minutes": 10,
+          "due_slots": 12,
+          "due_minutes": 60,
+          "hard_deadline_slots": 10,
+          "hard_deadline_minutes": 50,
+          "weight": 4
+        },
+        {
+          "task_id": "T4",
+          "duration_slots": 2,
+          "duration_minutes": 10,
+          "due_slots": 12,
+          "due_minutes": 60,
+          "hard_deadline_slots": null,
+          "hard_deadline_minutes": null,
+          "weight": 5
+        }
+      ],
+      "semantic_equivalence_verified": true,
+      "verification": "source constraint snapshot and SHA-256 unchanged; all time conversions round-trip; every predecessor edge represented once"
+    },
+    {
+      "case_id": "case-00200409",
+      "seed": 200409,
+      "transform_seed": 20261213,
+      "source_constraints_sha256": "843f8452531eb511be5a65fc47fb6e68becee4543d4291ac42896b938b44de95",
+      "hard_text_sha256": "65cb58e50047befa8bb1a51aca1e96c1ea8faa0b0fc884c2d2a6af53c6bd47cc",
+      "transforms": [
+        "synonym_paraphrase",
+        "information_reordering",
+        "explicitly_marked_distractor",
+        "implicit_precedence",
+        "five_minute_unit_conversion",
+        "mixed_number_formats"
+      ],
+      "task_order": [
+        "T2",
+        "T4",
+        "T1",
+        "T6",
+        "T7",
+        "T3",
+        "T5"
+      ],
+      "dependency_edges_in_text": [
+        "T1>T2",
+        "T2>T3",
+        "T3>T4",
+        "T4>T5",
+        "T5>T6",
+        "T6>T7"
+      ],
+      "time_conversion_minutes_per_slot": 5,
+      "numeric_mapping": [
+        {
+          "task_id": "T2",
+          "duration_slots": 4,
+          "duration_minutes": 20,
+          "due_slots": 4,
+          "due_minutes": 20,
+          "hard_deadline_slots": null,
+          "hard_deadline_minutes": null,
+          "weight": 5
+        },
+        {
+          "task_id": "T4",
+          "duration_slots": 4,
+          "duration_minutes": 20,
+          "due_slots": 12,
+          "due_minutes": 60,
+          "hard_deadline_slots": null,
+          "hard_deadline_minutes": null,
+          "weight": 2
+        },
+        {
+          "task_id": "T1",
+          "duration_slots": 4,
+          "duration_minutes": 20,
+          "due_slots": 8,
+          "due_minutes": 40,
+          "hard_deadline_slots": null,
+          "hard_deadline_minutes": null,
+          "weight": 3
+        },
+        {
+          "task_id": "T6",
+          "duration_slots": 4,
+          "duration_minutes": 20,
+          "due_slots": 4,
+          "due_minutes": 20,
+          "hard_deadline_slots": null,
+          "hard_deadline_minutes": null,
+          "weight": 3
+        },
+        {
+          "task_id": "T7",
+          "duration_slots": 4,
+          "duration_minutes": 20,
+          "due_slots": 8,
+          "due_minutes": 40,
+          "hard_deadline_slots": null,
+          "hard_deadline_minutes": null,
+          "weight": 5
+        },
+        {
+          "task_id": "T3",
+          "duration_slots": 4,
+          "duration_minutes": 20,
+          "due_slots": 12,
+          "due_minutes": 60,
+          "hard_deadline_slots": null,
+          "hard_deadline_minutes": null,
+          "weight": 2
+        },
+        {
+          "task_id": "T5",
+          "duration_slots": 4,
+          "duration_minutes": 20,
+          "due_slots": 8,
+          "due_minutes": 40,
+          "hard_deadline_slots": null,
+          "hard_deadline_minutes": null,
+          "weight": 1
+        }
+      ],
+      "semantic_equivalence_verified": true,
+      "verification": "source constraint snapshot and SHA-256 unchanged; all time conversions round-trip; every predecessor edge represented once"
+    },
+    {
+      "case_id": "case-00200417",
+      "seed": 200417,
+      "transform_seed": 20261213,
+      "source_constraints_sha256": "4dd565de101ec03c8d0fc5119d9afd35f295c57654b68768811237adb897b7ee",
+      "hard_text_sha256": "85f56db555f05ab4516852ce57c92b008d2a081945da20e6545df6b32f365731",
+      "transforms": [
+        "synonym_paraphrase",
+        "information_reordering",
+        "explicitly_marked_distractor",
+        "implicit_precedence",
+        "five_minute_unit_conversion",
+        "mixed_number_formats"
+      ],
+      "task_order": [
+        "T1",
+        "T4",
+        "T2",
+        "T5",
+        "T3"
+      ],
+      "dependency_edges_in_text": [
+        "T1>T3",
+        "T2>T5",
+        "T3>T4"
+      ],
+      "time_conversion_minutes_per_slot": 5,
+      "numeric_mapping": [
+        {
+          "task_id": "T1",
+          "duration_slots": 1,
+          "duration_minutes": 5,
+          "due_slots": 11,
+          "due_minutes": 55,
+          "hard_deadline_slots": null,
+          "hard_deadline_minutes": null,
+          "weight": 3
+        },
+        {
+          "task_id": "T4",
+          "duration_slots": 1,
+          "duration_minutes": 5,
+          "due_slots": 2,
+          "due_minutes": 10,
+          "hard_deadline_slots": null,
+          "hard_deadline_minutes": null,
+          "weight": 3
+        },
+        {
+          "task_id": "T2",
+          "duration_slots": 2,
+          "duration_minutes": 10,
+          "due_slots": 2,
+          "due_minutes": 10,
+          "hard_deadline_slots": null,
+          "hard_deadline_minutes": null,
+          "weight": 5
+        },
+        {
+          "task_id": "T5",
+          "duration_slots": 2,
+          "duration_minutes": 10,
+          "due_slots": 2,
+          "due_minutes": 10,
+          "hard_deadline_slots": null,
+          "hard_deadline_minutes": null,
+          "weight": 4
+        },
+        {
+          "task_id": "T3",
+          "duration_slots": 1,
+          "duration_minutes": 5,
+          "due_slots": 3,
+          "due_minutes": 15,
+          "hard_deadline_slots": null,
+          "hard_deadline_minutes": null,
+          "weight": 5
+        }
+      ],
+      "semantic_equivalence_verified": true,
+      "verification": "source constraint snapshot and SHA-256 unchanged; all time conversions round-trip; every predecessor edge represented once"
+    },
+    {
+      "case_id": "case-00200429",
+      "seed": 200429,
+      "transform_seed": 20261213,
+      "source_constraints_sha256": "0fdfb9408de0861b3d19e9b048468d3f11d6919c86e23a4f938132dce0dea9fd",
+      "hard_text_sha256": "33aabbe483aafa1c04e2a6546005421e995570c8c82c01232936128c2b33c15e",
+      "transforms": [
+        "synonym_paraphrase",
+        "information_reordering",
+        "explicitly_marked_distractor",
+        "implicit_precedence",
+        "five_minute_unit_conversion",
+        "mixed_number_formats"
+      ],
+      "task_order": [
+        "T1",
+        "T2",
+        "T3",
+        "T4"
+      ],
+      "dependency_edges_in_text": [
+        "T1>T2",
+        "T2>T3",
+        "T3>T4"
+      ],
+      "time_conversion_minutes_per_slot": 5,
+      "numeric_mapping": [
+        {
+          "task_id": "T1",
+          "duration_slots": 4,
+          "duration_minutes": 20,
+          "due_slots": 12,
+          "due_minutes": 60,
+          "hard_deadline_slots": null,
+          "hard_deadline_minutes": null,
+          "weight": 1
+        },
+        {
+          "task_id": "T2",
+          "duration_slots": 4,
+          "duration_minutes": 20,
+          "due_slots": 12,
+          "due_minutes": 60,
+          "hard_deadline_slots": null,
+          "hard_deadline_minutes": null,
+          "weight": 4
+        },
+        {
+          "task_id": "T3",
+          "duration_slots": 4,
+          "duration_minutes": 20,
+          "due_slots": 4,
+          "due_minutes": 20,
+          "hard_deadline_slots": null,
+          "hard_deadline_minutes": null,
+          "weight": 2
+        },
+        {
+          "task_id": "T4",
+          "duration_slots": 4,
+          "duration_minutes": 20,
+          "due_slots": 4,
+          "due_minutes": 20,
+          "hard_deadline_slots": null,
+          "hard_deadline_minutes": null,
+          "weight": 5
+        }
+      ],
+      "semantic_equivalence_verified": true,
+      "verification": "source constraint snapshot and SHA-256 unchanged; all time conversions round-trip; every predecessor edge represented once"
+    },
+    {
+      "case_id": "case-00200439",
+      "seed": 200439,
+      "transform_seed": 20261213,
+      "source_constraints_sha256": "cc3427e627c8e908e2dde78dfc299157a601f7df2c0ffe0f2ff35cd1a830a514",
+      "hard_text_sha256": "313c2513beba82e75dc6f76df38d7f5ef86d265cd4001578c68092dd299eaa5c",
+      "transforms": [
+        "synonym_paraphrase",
+        "information_reordering",
+        "explicitly_marked_distractor",
+        "implicit_precedence",
+        "five_minute_unit_conversion",
+        "mixed_number_formats"
+      ],
+      "task_order": [
+        "T4",
+        "T3",
+        "T1",
+        "T6",
+        "T5",
+        "T2"
+      ],
+      "dependency_edges_in_text": [
+        "T1>T4",
+        "T2>T3",
+        "T3>T5",
+        "T5>T6"
+      ],
+      "time_conversion_minutes_per_slot": 5,
+      "numeric_mapping": [
+        {
+          "task_id": "T4",
+          "duration_slots": 2,
+          "duration_minutes": 10,
+          "due_slots": 10,
+          "due_minutes": 50,
+          "hard_deadline_slots": null,
+          "hard_deadline_minutes": null,
+          "weight": 2
+        },
+        {
+          "task_id": "T3",
+          "duration_slots": 1,
+          "duration_minutes": 5,
+          "due_slots": 3,
+          "due_minutes": 15,
+          "hard_deadline_slots": null,
+          "hard_deadline_minutes": null,
+          "weight": 3
+        },
+        {
+          "task_id": "T1",
+          "duration_slots": 2,
+          "duration_minutes": 10,
+          "due_slots": 10,
+          "due_minutes": 50,
+          "hard_deadline_slots": null,
+          "hard_deadline_minutes": null,
+          "weight": 1
+        },
+        {
+          "task_id": "T6",
+          "duration_slots": 2,
+          "duration_minutes": 10,
+          "due_slots": 4,
+          "due_minutes": 20,
+          "hard_deadline_slots": null,
+          "hard_deadline_minutes": null,
+          "weight": 5
+        },
+        {
+          "task_id": "T5",
+          "duration_slots": 1,
+          "duration_minutes": 5,
+          "due_slots": 4,
+          "due_minutes": 20,
+          "hard_deadline_slots": 3,
+          "hard_deadline_minutes": 15,
+          "weight": 5
+        },
+        {
+          "task_id": "T2",
+          "duration_slots": 1,
+          "duration_minutes": 5,
+          "due_slots": 3,
+          "due_minutes": 15,
+          "hard_deadline_slots": null,
+          "hard_deadline_minutes": null,
+          "weight": 3
+        }
+      ],
+      "semantic_equivalence_verified": true,
+      "verification": "source constraint snapshot and SHA-256 unchanged; all time conversions round-trip; every predecessor edge represented once"
+    },
+    {
+      "case_id": "case-00200447",
+      "seed": 200447,
+      "transform_seed": 20261213,
+      "source_constraints_sha256": "cae71046c5c5e82ed4eabb6c79ba8a60c66357f94c5e31fa41d952f080c9d615",
+      "hard_text_sha256": "540e278302ee4c11233b1571be3766e0c96bd3f819d79f38fa2ce2157c5f15c8",
+      "transforms": [
+        "synonym_paraphrase",
+        "information_reordering",
+        "explicitly_marked_distractor",
+        "implicit_precedence",
+        "five_minute_unit_conversion",
+        "mixed_number_formats"
+      ],
+      "task_order": [
+        "T2",
+        "T4",
+        "T5",
+        "T1",
+        "T6",
+        "T7",
+        "T3"
+      ],
+      "dependency_edges_in_text": [
+        "T1>T3",
+        "T2>T4",
+        "T3>T5",
+        "T4>T6"
+      ],
+      "time_conversion_minutes_per_slot": 5,
+      "numeric_mapping": [
+        {
+          "task_id": "T2",
+          "duration_slots": 2,
+          "duration_minutes": 10,
+          "due_slots": 10,
+          "due_minutes": 50,
+          "hard_deadline_slots": null,
+          "hard_deadline_minutes": null,
+          "weight": 3
+        },
+        {
+          "task_id": "T4",
+          "duration_slots": 2,
+          "duration_minutes": 10,
+          "due_slots": 12,
+          "due_minutes": 60,
+          "hard_deadline_slots": null,
+          "hard_deadline_minutes": null,
+          "weight": 4
+        },
+        {
+          "task_id": "T5",
+          "duration_slots": 1,
+          "duration_minutes": 5,
+          "due_slots": 12,
+          "due_minutes": 60,
+          "hard_deadline_slots": 7,
+          "hard_deadline_minutes": 35,
+          "weight": 3
+        },
+        {
+          "task_id": "T1",
+          "duration_slots": 2,
+          "duration_minutes": 10,
+          "due_slots": 4,
+          "due_minutes": 20,
+          "hard_deadline_slots": null,
+          "hard_deadline_minutes": null,
+          "weight": 4
+        },
+        {
+          "task_id": "T6",
+          "duration_slots": 2,
+          "duration_minutes": 10,
+          "due_slots": 9,
+          "due_minutes": 45,
+          "hard_deadline_slots": null,
+          "hard_deadline_minutes": null,
+          "weight": 5
+        },
+        {
+          "task_id": "T7",
+          "duration_slots": 1,
+          "duration_minutes": 5,
+          "due_slots": 3,
+          "due_minutes": 15,
+          "hard_deadline_slots": null,
+          "hard_deadline_minutes": null,
+          "weight": 2
+        },
+        {
+          "task_id": "T3",
+          "duration_slots": 2,
+          "duration_minutes": 10,
+          "due_slots": 9,
+          "due_minutes": 45,
+          "hard_deadline_slots": null,
+          "hard_deadline_minutes": null,
+          "weight": 1
+        }
+      ],
+      "semantic_equivalence_verified": true,
+      "verification": "source constraint snapshot and SHA-256 unchanged; all time conversions round-trip; every predecessor edge represented once"
+    },
+    {
+      "case_id": "case-00200458",
+      "seed": 200458,
+      "transform_seed": 20261213,
+      "source_constraints_sha256": "ff194e51f6c1ea63c6ff2efb25285735dd129876c934437c366ccf143deb65c6",
+      "hard_text_sha256": "1c21a31ca069dd504d8ae12a60a5e4bbab74d7a1ef0edc8f10ea669601e4fcda",
+      "transforms": [
+        "synonym_paraphrase",
+        "information_reordering",
+        "explicitly_marked_distractor",
+        "implicit_precedence",
+        "five_minute_unit_conversion",
+        "mixed_number_formats"
+      ],
+      "task_order": [
+        "T1",
+        "T2",
+        "T5",
+        "T8",
+        "T3",
+        "T6",
+        "T7",
+        "T4"
+      ],
+      "dependency_edges_in_text": [
+        "T1>T4",
+        "T2>T3",
+        "T3>T5",
+        "T4>T6",
+        "T5>T8"
+      ],
+      "time_conversion_minutes_per_slot": 5,
+      "numeric_mapping": [
+        {
+          "task_id": "T1",
+          "duration_slots": 2,
+          "duration_minutes": 10,
+          "due_slots": 4,
+          "due_minutes": 20,
+          "hard_deadline_slots": null,
+          "hard_deadline_minutes": null,
+          "weight": 3
+        },
+        {
+          "task_id": "T2",
+          "duration_slots": 1,
+          "duration_minutes": 5,
+          "due_slots": 6,
+          "due_minutes": 30,
+          "hard_deadline_slots": null,
+          "hard_deadline_minutes": null,
+          "weight": 1
+        },
+        {
+          "task_id": "T5",
+          "duration_slots": 2,
+          "duration_minutes": 10,
+          "due_slots": 4,
+          "due_minutes": 20,
+          "hard_deadline_slots": null,
+          "hard_deadline_minutes": null,
+          "weight": 3
+        },
+        {
+          "task_id": "T8",
+          "duration_slots": 1,
+          "duration_minutes": 5,
+          "due_slots": 2,
+          "due_minutes": 10,
+          "hard_deadline_slots": null,
+          "hard_deadline_minutes": null,
+          "weight": 5
+        },
+        {
+          "task_id": "T3",
+          "duration_slots": 2,
+          "duration_minutes": 10,
+          "due_slots": 5,
+          "due_minutes": 25,
+          "hard_deadline_slots": null,
+          "hard_deadline_minutes": null,
+          "weight": 5
+        },
+        {
+          "task_id": "T6",
+          "duration_slots": 1,
+          "duration_minutes": 5,
+          "due_slots": 9,
+          "due_minutes": 45,
+          "hard_deadline_slots": 11,
+          "hard_deadline_minutes": 55,
+          "weight": 3
+        },
+        {
+          "task_id": "T7",
+          "duration_slots": 1,
+          "duration_minutes": 5,
+          "due_slots": 11,
+          "due_minutes": 55,
+          "hard_deadline_slots": null,
+          "hard_deadline_minutes": null,
+          "weight": 5
+        },
+        {
+          "task_id": "T4",
+          "duration_slots": 2,
+          "duration_minutes": 10,
+          "due_slots": 2,
+          "due_minutes": 10,
+          "hard_deadline_slots": null,
+          "hard_deadline_minutes": null,
+          "weight": 5
+        }
+      ],
+      "semantic_equivalence_verified": true,
+      "verification": "source constraint snapshot and SHA-256 unchanged; all time conversions round-trip; every predecessor edge represented once"
+    },
+    {
+      "case_id": "case-00200465",
+      "seed": 200465,
+      "transform_seed": 20261213,
+      "source_constraints_sha256": "61b75e067fac2d553ac9ac42b7b21bfc731d6d4a7aef9888e9e9650894f659ed",
+      "hard_text_sha256": "970bb81e05b27af4b6db8b64327a7ae7ad732847580a39ec32e940d26a2186c3",
+      "transforms": [
+        "synonym_paraphrase",
+        "information_reordering",
+        "explicitly_marked_distractor",
+        "implicit_precedence",
+        "five_minute_unit_conversion",
+        "mixed_number_formats"
+      ],
+      "task_order": [
+        "T6",
+        "T5",
+        "T7",
+        "T1",
+        "T4",
+        "T2",
+        "T3"
+      ],
+      "dependency_edges_in_text": [
+        "T2>T5",
+        "T3>T6",
+        "T4>T7"
+      ],
+      "time_conversion_minutes_per_slot": 5,
+      "numeric_mapping": [
+        {
+          "task_id": "T6",
+          "duration_slots": 1,
+          "duration_minutes": 5,
+          "due_slots": 12,
+          "due_minutes": 60,
+          "hard_deadline_slots": null,
+          "hard_deadline_minutes": null,
+          "weight": 5
+        },
+        {
+          "task_id": "T5",
+          "duration_slots": 1,
+          "duration_minutes": 5,
+          "due_slots": 9,
+          "due_minutes": 45,
+          "hard_deadline_slots": null,
+          "hard_deadline_minutes": null,
+          "weight": 5
+        },
+        {
+          "task_id": "T7",
+          "duration_slots": 1,
+          "duration_minutes": 5,
+          "due_slots": 2,
+          "due_minutes": 10,
+          "hard_deadline_slots": null,
+          "hard_deadline_minutes": null,
+          "weight": 4
+        },
+        {
+          "task_id": "T1",
+          "duration_slots": 2,
+          "duration_minutes": 10,
+          "due_slots": 3,
+          "due_minutes": 15,
+          "hard_deadline_slots": null,
+          "hard_deadline_minutes": null,
+          "weight": 5
+        },
+        {
+          "task_id": "T4",
+          "duration_slots": 1,
+          "duration_minutes": 5,
+          "due_slots": 2,
+          "due_minutes": 10,
+          "hard_deadline_slots": null,
+          "hard_deadline_minutes": null,
+          "weight": 3
+        },
+        {
+          "task_id": "T2",
+          "duration_slots": 2,
+          "duration_minutes": 10,
+          "due_slots": 2,
+          "due_minutes": 10,
+          "hard_deadline_slots": null,
+          "hard_deadline_minutes": null,
+          "weight": 4
+        },
+        {
+          "task_id": "T3",
+          "duration_slots": 2,
+          "duration_minutes": 10,
+          "due_slots": 3,
+          "due_minutes": 15,
+          "hard_deadline_slots": null,
+          "hard_deadline_minutes": null,
+          "weight": 4
+        }
+      ],
+      "semantic_equivalence_verified": true,
+      "verification": "source constraint snapshot and SHA-256 unchanged; all time conversions round-trip; every predecessor edge represented once"
+    },
+    {
+      "case_id": "case-00200469",
+      "seed": 200469,
+      "transform_seed": 20261213,
+      "source_constraints_sha256": "bd4fff225d8fc71fe359595e4f6b08f1b618ba58ba726fbf794da6defd25c476",
+      "hard_text_sha256": "05956281ae5307f6de46ca05dce7657d51da5f6c30f10501f6dc8a0c3802079c",
+      "transforms": [
+        "synonym_paraphrase",
+        "information_reordering",
+        "explicitly_marked_distractor",
+        "implicit_precedence",
+        "five_minute_unit_conversion",
+        "mixed_number_formats"
+      ],
+      "task_order": [
+        "T1",
+        "T5",
+        "T4",
+        "T8",
+        "T3",
+        "T6",
+        "T7",
+        "T2"
+      ],
+      "dependency_edges_in_text": [
+        "T1>T5",
+        "T2>T4",
+        "T3>T6",
+        "T6>T8"
+      ],
+      "time_conversion_minutes_per_slot": 5,
+      "numeric_mapping": [
+        {
+          "task_id": "T1",
+          "duration_slots": 2,
+          "duration_minutes": 10,
+          "due_slots": 2,
+          "due_minutes": 10,
+          "hard_deadline_slots": null,
+          "hard_deadline_minutes": null,
+          "weight": 4
+        },
+        {
+          "task_id": "T5",
+          "duration_slots": 2,
+          "duration_minutes": 10,
+          "due_slots": 4,
+          "due_minutes": 20,
+          "hard_deadline_slots": 6,
+          "hard_deadline_minutes": 30,
+          "weight": 3
+        },
+        {
+          "task_id": "T4",
+          "duration_slots": 2,
+          "duration_minutes": 10,
+          "due_slots": 9,
+          "due_minutes": 45,
+          "hard_deadline_slots": 6,
+          "hard_deadline_minutes": 30,
+          "weight": 3
+        },
+        {
+          "task_id": "T8",
+          "duration_slots": 2,
+          "duration_minutes": 10,
+          "due_slots": 10,
+          "due_minutes": 50,
+          "hard_deadline_slots": null,
+          "hard_deadline_minutes": null,
+          "weight": 5
+        },
+        {
+          "task_id": "T3",
+          "duration_slots": 2,
+          "duration_minutes": 10,
+          "due_slots": 8,
+          "due_minutes": 40,
+          "hard_deadline_slots": null,
+          "hard_deadline_minutes": null,
+          "weight": 3
+        },
+        {
+          "task_id": "T6",
+          "duration_slots": 1,
+          "duration_minutes": 5,
+          "due_slots": 12,
+          "due_minutes": 60,
+          "hard_deadline_slots": null,
+          "hard_deadline_minutes": null,
+          "weight": 4
+        },
+        {
+          "task_id": "T7",
+          "duration_slots": 2,
+          "duration_minutes": 10,
+          "due_slots": 4,
+          "due_minutes": 20,
+          "hard_deadline_slots": 9,
+          "hard_deadline_minutes": 45,
+          "weight": 5
+        },
+        {
+          "task_id": "T2",
+          "duration_slots": 1,
+          "duration_minutes": 5,
+          "due_slots": 12,
+          "due_minutes": 60,
+          "hard_deadline_slots": null,
+          "hard_deadline_minutes": null,
+          "weight": 2
+        }
+      ],
+      "semantic_equivalence_verified": true,
+      "verification": "source constraint snapshot and SHA-256 unchanged; all time conversions round-trip; every predecessor edge represented once"
+    },
+    {
+      "case_id": "case-00200494",
+      "seed": 200494,
+      "transform_seed": 20261213,
+      "source_constraints_sha256": "6a080eeb765a5d4433917daf9df2a35cbcc8fa2b72a72597f534b53f217dba7c",
+      "hard_text_sha256": "25fc79f48a2ca95a478f777e7804e9f21a2a4b8ae28ac2c3b19dbdab94bad9fa",
+      "transforms": [
+        "synonym_paraphrase",
+        "information_reordering",
+        "explicitly_marked_distractor",
+        "implicit_precedence",
+        "five_minute_unit_conversion",
+        "mixed_number_formats"
+      ],
+      "task_order": [
+        "T2",
+        "T7",
+        "T5",
+        "T4",
+        "T1",
+        "T6",
+        "T3"
+      ],
+      "dependency_edges_in_text": [
+        "T1>T3",
+        "T3>T5",
+        "T4>T6",
+        "T5>T7"
+      ],
+      "time_conversion_minutes_per_slot": 5,
+      "numeric_mapping": [
+        {
+          "task_id": "T2",
+          "duration_slots": 2,
+          "duration_minutes": 10,
+          "due_slots": 2,
+          "due_minutes": 10,
+          "hard_deadline_slots": null,
+          "hard_deadline_minutes": null,
+          "weight": 5
+        },
+        {
+          "task_id": "T7",
+          "duration_slots": 2,
+          "duration_minutes": 10,
+          "due_slots": 10,
+          "due_minutes": 50,
+          "hard_deadline_slots": 7,
+          "hard_deadline_minutes": 35,
+          "weight": 3
+        },
+        {
+          "task_id": "T5",
+          "duration_slots": 1,
+          "duration_minutes": 5,
+          "due_slots": 8,
+          "due_minutes": 40,
+          "hard_deadline_slots": null,
+          "hard_deadline_minutes": null,
+          "weight": 1
+        },
+        {
+          "task_id": "T4",
+          "duration_slots": 1,
+          "duration_minutes": 5,
+          "due_slots": 2,
+          "due_minutes": 10,
+          "hard_deadline_slots": 6,
+          "hard_deadline_minutes": 30,
+          "weight": 4
+        },
+        {
+          "task_id": "T1",
+          "duration_slots": 1,
+          "duration_minutes": 5,
+          "due_slots": 4,
+          "due_minutes": 20,
+          "hard_deadline_slots": null,
+          "hard_deadline_minutes": null,
+          "weight": 2
+        },
+        {
+          "task_id": "T6",
+          "duration_slots": 1,
+          "duration_minutes": 5,
+          "due_slots": 2,
+          "due_minutes": 10,
+          "hard_deadline_slots": 8,
+          "hard_deadline_minutes": 40,
+          "weight": 2
+        },
+        {
+          "task_id": "T3",
+          "duration_slots": 2,
+          "duration_minutes": 10,
+          "due_slots": 9,
+          "due_minutes": 45,
+          "hard_deadline_slots": null,
+          "hard_deadline_minutes": null,
+          "weight": 2
+        }
+      ],
+      "semantic_equivalence_verified": true,
+      "verification": "source constraint snapshot and SHA-256 unchanged; all time conversions round-trip; every predecessor edge represented once"
+    },
+    {
+      "case_id": "case-00200495",
+      "seed": 200495,
+      "transform_seed": 20261213,
+      "source_constraints_sha256": "47e4add7407d4938f0beaedc995cfdd1436f49553b66a732b0ed2552eb3f4f05",
+      "hard_text_sha256": "1eb54ea8828b5e213c77a506ac9900d566f9a5bd3f47a169cbb15fee56a490a8",
+      "transforms": [
+        "synonym_paraphrase",
+        "information_reordering",
+        "explicitly_marked_distractor",
+        "implicit_precedence",
+        "five_minute_unit_conversion",
+        "mixed_number_formats"
+      ],
+      "task_order": [
+        "T4",
+        "T6",
+        "T2",
+        "T5",
+        "T1",
+        "T3"
+      ],
+      "dependency_edges_in_text": [
+        "T1>T2",
+        "T2>T3",
+        "T3>T4",
+        "T4>T5",
+        "T5>T6"
+      ],
+      "time_conversion_minutes_per_slot": 5,
+      "numeric_mapping": [
+        {
+          "task_id": "T4",
+          "duration_slots": 4,
+          "duration_minutes": 20,
+          "due_slots": 4,
+          "due_minutes": 20,
+          "hard_deadline_slots": null,
+          "hard_deadline_minutes": null,
+          "weight": 4
+        },
+        {
+          "task_id": "T6",
+          "duration_slots": 4,
+          "duration_minutes": 20,
+          "due_slots": 8,
+          "due_minutes": 40,
+          "hard_deadline_slots": null,
+          "hard_deadline_minutes": null,
+          "weight": 2
+        },
+        {
+          "task_id": "T2",
+          "duration_slots": 4,
+          "duration_minutes": 20,
+          "due_slots": 8,
+          "due_minutes": 40,
+          "hard_deadline_slots": null,
+          "hard_deadline_minutes": null,
+          "weight": 2
+        },
+        {
+          "task_id": "T5",
+          "duration_slots": 4,
+          "duration_minutes": 20,
+          "due_slots": 8,
+          "due_minutes": 40,
+          "hard_deadline_slots": null,
+          "hard_deadline_minutes": null,
+          "weight": 1
+        },
+        {
+          "task_id": "T1",
+          "duration_slots": 4,
+          "duration_minutes": 20,
+          "due_slots": 4,
+          "due_minutes": 20,
+          "hard_deadline_slots": null,
+          "hard_deadline_minutes": null,
+          "weight": 3
+        },
+        {
+          "task_id": "T3",
+          "duration_slots": 4,
+          "duration_minutes": 20,
+          "due_slots": 12,
+          "due_minutes": 60,
+          "hard_deadline_slots": null,
+          "hard_deadline_minutes": null,
+          "weight": 2
+        }
+      ],
+      "semantic_equivalence_verified": true,
+      "verification": "source constraint snapshot and SHA-256 unchanged; all time conversions round-trip; every predecessor edge represented once"
+    },
+    {
+      "case_id": "case-00200548",
+      "seed": 200548,
+      "transform_seed": 20261213,
+      "source_constraints_sha256": "ef8fdab3645c3fd345832daa4b075836dcc13cad9c4a74c29a85c395a141dc04",
+      "hard_text_sha256": "7a20b4f1c1fe333efe1f8e81fec810444895d530f3fdcda6216ac93dbfb142dd",
+      "transforms": [
+        "synonym_paraphrase",
+        "information_reordering",
+        "explicitly_marked_distractor",
+        "implicit_precedence",
+        "five_minute_unit_conversion",
+        "mixed_number_formats"
+      ],
+      "task_order": [
+        "T2",
+        "T6",
+        "T4",
+        "T1",
+        "T3",
+        "T5"
+      ],
+      "dependency_edges_in_text": [
+        "T1>T3",
+        "T2>T4",
+        "T4>T6"
+      ],
+      "time_conversion_minutes_per_slot": 5,
+      "numeric_mapping": [
+        {
+          "task_id": "T2",
+          "duration_slots": 2,
+          "duration_minutes": 10,
+          "due_slots": 5,
+          "due_minutes": 25,
+          "hard_deadline_slots": null,
+          "hard_deadline_minutes": null,
+          "weight": 3
+        },
+        {
+          "task_id": "T6",
+          "duration_slots": 2,
+          "duration_minutes": 10,
+          "due_slots": 6,
+          "due_minutes": 30,
+          "hard_deadline_slots": null,
+          "hard_deadline_minutes": null,
+          "weight": 5
+        },
+        {
+          "task_id": "T4",
+          "duration_slots": 2,
+          "duration_minutes": 10,
+          "due_slots": 10,
+          "due_minutes": 50,
+          "hard_deadline_slots": null,
+          "hard_deadline_minutes": null,
+          "weight": 4
+        },
+        {
+          "task_id": "T1",
+          "duration_slots": 2,
+          "duration_minutes": 10,
+          "due_slots": 11,
+          "due_minutes": 55,
+          "hard_deadline_slots": null,
+          "hard_deadline_minutes": null,
+          "weight": 1
+        },
+        {
+          "task_id": "T3",
+          "duration_slots": 2,
+          "duration_minutes": 10,
+          "due_slots": 4,
+          "due_minutes": 20,
+          "hard_deadline_slots": null,
+          "hard_deadline_minutes": null,
+          "weight": 1
+        },
+        {
+          "task_id": "T5",
+          "duration_slots": 1,
+          "duration_minutes": 5,
+          "due_slots": 11,
+          "due_minutes": 55,
+          "hard_deadline_slots": null,
+          "hard_deadline_minutes": null,
+          "weight": 5
+        }
+      ],
+      "semantic_equivalence_verified": true,
+      "verification": "source constraint snapshot and SHA-256 unchanged; all time conversions round-trip; every predecessor edge represented once"
+    },
+    {
+      "case_id": "case-00200549",
+      "seed": 200549,
+      "transform_seed": 20261213,
+      "source_constraints_sha256": "03ee6a1eb83696cdd04aa09dc06467ab93074554a93de070c47ad12577db45b1",
+      "hard_text_sha256": "4003754b6ff417db339ea832aff2bf755126cac579c9e7e9fc2ddf527435ee19",
+      "transforms": [
+        "synonym_paraphrase",
+        "information_reordering",
+        "explicitly_marked_distractor",
+        "implicit_precedence",
+        "five_minute_unit_conversion",
+        "mixed_number_formats"
+      ],
+      "task_order": [
+        "T5",
+        "T2",
+        "T6",
+        "T3",
+        "T4",
+        "T1"
+      ],
+      "dependency_edges_in_text": [
+        "T1>T4",
+        "T2>T3",
+        "T3>T5",
+        "T4>T6"
+      ],
+      "time_conversion_minutes_per_slot": 5,
+      "numeric_mapping": [
+        {
+          "task_id": "T5",
+          "duration_slots": 2,
+          "duration_minutes": 10,
+          "due_slots": 4,
+          "due_minutes": 20,
+          "hard_deadline_slots": null,
+          "hard_deadline_minutes": null,
+          "weight": 1
+        },
+        {
+          "task_id": "T2",
+          "duration_slots": 1,
+          "duration_minutes": 5,
+          "due_slots": 11,
+          "due_minutes": 55,
+          "hard_deadline_slots": null,
+          "hard_deadline_minutes": null,
+          "weight": 5
+        },
+        {
+          "task_id": "T6",
+          "duration_slots": 1,
+          "duration_minutes": 5,
+          "due_slots": 12,
+          "due_minutes": 60,
+          "hard_deadline_slots": null,
+          "hard_deadline_minutes": null,
+          "weight": 3
+        },
+        {
+          "task_id": "T3",
+          "duration_slots": 1,
+          "duration_minutes": 5,
+          "due_slots": 11,
+          "due_minutes": 55,
+          "hard_deadline_slots": null,
+          "hard_deadline_minutes": null,
+          "weight": 3
+        },
+        {
+          "task_id": "T4",
+          "duration_slots": 2,
+          "duration_minutes": 10,
+          "due_slots": 9,
+          "due_minutes": 45,
+          "hard_deadline_slots": null,
+          "hard_deadline_minutes": null,
+          "weight": 1
+        },
+        {
+          "task_id": "T1",
+          "duration_slots": 2,
+          "duration_minutes": 10,
+          "due_slots": 11,
+          "due_minutes": 55,
+          "hard_deadline_slots": null,
+          "hard_deadline_minutes": null,
+          "weight": 2
+        }
+      ],
+      "semantic_equivalence_verified": true,
+      "verification": "source constraint snapshot and SHA-256 unchanged; all time conversions round-trip; every predecessor edge represented once"
+    },
+    {
+      "case_id": "case-00200609",
+      "seed": 200609,
+      "transform_seed": 20261213,
+      "source_constraints_sha256": "4722f1a2d507198459608b4810f476a478fa2730d6caf364d2246f46424117c8",
+      "hard_text_sha256": "7c9d4f4ee79e70b62de6d5817f1e2716bc570fce9e93351c8e21f3821f4d6b1b",
+      "transforms": [
+        "synonym_paraphrase",
+        "information_reordering",
+        "explicitly_marked_distractor",
+        "implicit_precedence",
+        "five_minute_unit_conversion",
+        "mixed_number_formats"
+      ],
+      "task_order": [
+        "T2",
+        "T6",
+        "T3",
+        "T5",
+        "T1",
+        "T7",
+        "T4"
+      ],
+      "dependency_edges_in_text": [
+        "T1>T4",
+        "T2>T6",
+        "T3>T7",
+        "T4>T5"
+      ],
+      "time_conversion_minutes_per_slot": 5,
+      "numeric_mapping": [
+        {
+          "task_id": "T2",
+          "duration_slots": 2,
+          "duration_minutes": 10,
+          "due_slots": 11,
+          "due_minutes": 55,
+          "hard_deadline_slots": null,
+          "hard_deadline_minutes": null,
+          "weight": 2
+        },
+        {
+          "task_id": "T6",
+          "duration_slots": 2,
+          "duration_minutes": 10,
+          "due_slots": 10,
+          "due_minutes": 50,
+          "hard_deadline_slots": null,
+          "hard_deadline_minutes": null,
+          "weight": 1
+        },
+        {
+          "task_id": "T3",
+          "duration_slots": 2,
+          "duration_minutes": 10,
+          "due_slots": 11,
+          "due_minutes": 55,
+          "hard_deadline_slots": null,
+          "hard_deadline_minutes": null,
+          "weight": 2
+        },
+        {
+          "task_id": "T5",
+          "duration_slots": 2,
+          "duration_minutes": 10,
+          "due_slots": 8,
+          "due_minutes": 40,
+          "hard_deadline_slots": 12,
+          "hard_deadline_minutes": 60,
+          "weight": 3
+        },
+        {
+          "task_id": "T1",
+          "duration_slots": 1,
+          "duration_minutes": 5,
+          "due_slots": 2,
+          "due_minutes": 10,
+          "hard_deadline_slots": null,
+          "hard_deadline_minutes": null,
+          "weight": 4
+        },
+        {
+          "task_id": "T7",
+          "duration_slots": 2,
+          "duration_minutes": 10,
+          "due_slots": 9,
+          "due_minutes": 45,
+          "hard_deadline_slots": null,
+          "hard_deadline_minutes": null,
+          "weight": 1
+        },
+        {
+          "task_id": "T4",
+          "duration_slots": 1,
+          "duration_minutes": 5,
+          "due_slots": 4,
+          "due_minutes": 20,
+          "hard_deadline_slots": null,
+          "hard_deadline_minutes": null,
+          "weight": 1
+        }
+      ],
+      "semantic_equivalence_verified": true,
+      "verification": "source constraint snapshot and SHA-256 unchanged; all time conversions round-trip; every predecessor edge represented once"
+    },
+    {
+      "case_id": "case-00200620",
+      "seed": 200620,
+      "transform_seed": 20261213,
+      "source_constraints_sha256": "3bed0d60c924147e716a11551ab9f4332cf62bfd00b106aa7a153a6d98d4a3d5",
+      "hard_text_sha256": "8924f2d2c5858f3ed7adc06d851d96615a14e61013c92347e7291d374cf73f10",
+      "transforms": [
+        "synonym_paraphrase",
+        "information_reordering",
+        "explicitly_marked_distractor",
+        "implicit_precedence",
+        "five_minute_unit_conversion",
+        "mixed_number_formats"
+      ],
+      "task_order": [
+        "T3",
+        "T5",
+        "T2",
+        "T1",
+        "T7",
+        "T4",
+        "T6"
+      ],
+      "dependency_edges_in_text": [
+        "T1>T2",
+        "T2>T3",
+        "T3>T4",
+        "T4>T5",
+        "T5>T6",
+        "T6>T7"
+      ],
+      "time_conversion_minutes_per_slot": 5,
+      "numeric_mapping": [
+        {
+          "task_id": "T3",
+          "duration_slots": 4,
+          "duration_minutes": 20,
+          "due_slots": 12,
+          "due_minutes": 60,
+          "hard_deadline_slots": null,
+          "hard_deadline_minutes": null,
+          "weight": 2
+        },
+        {
+          "task_id": "T5",
+          "duration_slots": 4,
+          "duration_minutes": 20,
+          "due_slots": 8,
+          "due_minutes": 40,
+          "hard_deadline_slots": null,
+          "hard_deadline_minutes": null,
+          "weight": 1
+        },
+        {
+          "task_id": "T2",
+          "duration_slots": 4,
+          "duration_minutes": 20,
+          "due_slots": 4,
+          "due_minutes": 20,
+          "hard_deadline_slots": null,
+          "hard_deadline_minutes": null,
+          "weight": 5
+        },
+        {
+          "task_id": "T1",
+          "duration_slots": 4,
+          "duration_minutes": 20,
+          "due_slots": 8,
+          "due_minutes": 40,
+          "hard_deadline_slots": null,
+          "hard_deadline_minutes": null,
+          "weight": 3
+        },
+        {
+          "task_id": "T7",
+          "duration_slots": 4,
+          "duration_minutes": 20,
+          "due_slots": 4,
+          "due_minutes": 20,
+          "hard_deadline_slots": null,
+          "hard_deadline_minutes": null,
+          "weight": 2
+        },
+        {
+          "task_id": "T4",
+          "duration_slots": 4,
+          "duration_minutes": 20,
+          "due_slots": 12,
+          "due_minutes": 60,
+          "hard_deadline_slots": null,
+          "hard_deadline_minutes": null,
+          "weight": 1
+        },
+        {
+          "task_id": "T6",
+          "duration_slots": 4,
+          "duration_minutes": 20,
+          "due_slots": 12,
+          "due_minutes": 60,
+          "hard_deadline_slots": null,
+          "hard_deadline_minutes": null,
+          "weight": 3
+        }
+      ],
+      "semantic_equivalence_verified": true,
+      "verification": "source constraint snapshot and SHA-256 unchanged; all time conversions round-trip; every predecessor edge represented once"
+    },
+    {
+      "case_id": "case-00200645",
+      "seed": 200645,
+      "transform_seed": 20261213,
+      "source_constraints_sha256": "3e7eb7f1e2a996697fc1c86a23b454432d4a9f18cf842617e676838e213faf88",
+      "hard_text_sha256": "54c9006c7b8cee32e77a6bf6ea8e4ba4067a6b1af385c72957242e9ada3cb2b3",
+      "transforms": [
+        "synonym_paraphrase",
+        "information_reordering",
+        "explicitly_marked_distractor",
+        "implicit_precedence",
+        "five_minute_unit_conversion",
+        "mixed_number_formats"
+      ],
+      "task_order": [
+        "T2",
+        "T5",
+        "T1",
+        "T3",
+        "T4"
+      ],
+      "dependency_edges_in_text": [
+        "T1>T4",
+        "T2>T5"
+      ],
+      "time_conversion_minutes_per_slot": 5,
+      "numeric_mapping": [
+        {
+          "task_id": "T2",
+          "duration_slots": 1,
+          "duration_minutes": 5,
+          "due_slots": 8,
+          "due_minutes": 40,
+          "hard_deadline_slots": null,
+          "hard_deadline_minutes": null,
+          "weight": 3
+        },
+        {
+          "task_id": "T5",
+          "duration_slots": 2,
+          "duration_minutes": 10,
+          "due_slots": 2,
+          "due_minutes": 10,
+          "hard_deadline_slots": null,
+          "hard_deadline_minutes": null,
+          "weight": 2
+        },
+        {
+          "task_id": "T1",
+          "duration_slots": 1,
+          "duration_minutes": 5,
+          "due_slots": 3,
+          "due_minutes": 15,
+          "hard_deadline_slots": 8,
+          "hard_deadline_minutes": 40,
+          "weight": 2
+        },
+        {
+          "task_id": "T3",
+          "duration_slots": 2,
+          "duration_minutes": 10,
+          "due_slots": 2,
+          "due_minutes": 10,
+          "hard_deadline_slots": null,
+          "hard_deadline_minutes": null,
+          "weight": 5
+        },
+        {
+          "task_id": "T4",
+          "duration_slots": 2,
+          "duration_minutes": 10,
+          "due_slots": 10,
+          "due_minutes": 50,
+          "hard_deadline_slots": 5,
+          "hard_deadline_minutes": 25,
+          "weight": 5
+        }
+      ],
+      "semantic_equivalence_verified": true,
+      "verification": "source constraint snapshot and SHA-256 unchanged; all time conversions round-trip; every predecessor edge represented once"
+    },
+    {
+      "case_id": "case-00200763",
+      "seed": 200763,
+      "transform_seed": 20261213,
+      "source_constraints_sha256": "26ef0025d9ad1f7a9e504fa8cf5d43703d49b209adfa24ab6ca4627bbfe025d9",
+      "hard_text_sha256": "749728435211af443e593cb2741923f021cad9ad4ea1b22ac5e84cd52c4c2c92",
+      "transforms": [
+        "synonym_paraphrase",
+        "information_reordering",
+        "explicitly_marked_distractor",
+        "implicit_precedence",
+        "five_minute_unit_conversion",
+        "mixed_number_formats"
+      ],
+      "task_order": [
+        "T6",
+        "T3",
+        "T5",
+        "T1",
+        "T2",
+        "T4"
+      ],
+      "dependency_edges_in_text": [
+        "T1>T2",
+        "T2>T3",
+        "T3>T4",
+        "T4>T5",
+        "T5>T6"
+      ],
+      "time_conversion_minutes_per_slot": 5,
+      "numeric_mapping": [
+        {
+          "task_id": "T6",
+          "duration_slots": 4,
+          "duration_minutes": 20,
+          "due_slots": 8,
+          "due_minutes": 40,
+          "hard_deadline_slots": null,
+          "hard_deadline_minutes": null,
+          "weight": 2
+        },
+        {
+          "task_id": "T3",
+          "duration_slots": 4,
+          "duration_minutes": 20,
+          "due_slots": 8,
+          "due_minutes": 40,
+          "hard_deadline_slots": null,
+          "hard_deadline_minutes": null,
+          "weight": 4
+        },
+        {
+          "task_id": "T5",
+          "duration_slots": 4,
+          "duration_minutes": 20,
+          "due_slots": 4,
+          "due_minutes": 20,
+          "hard_deadline_slots": null,
+          "hard_deadline_minutes": null,
+          "weight": 5
+        },
+        {
+          "task_id": "T1",
+          "duration_slots": 4,
+          "duration_minutes": 20,
+          "due_slots": 8,
+          "due_minutes": 40,
+          "hard_deadline_slots": null,
+          "hard_deadline_minutes": null,
+          "weight": 1
+        },
+        {
+          "task_id": "T2",
+          "duration_slots": 4,
+          "duration_minutes": 20,
+          "due_slots": 4,
+          "due_minutes": 20,
+          "hard_deadline_slots": null,
+          "hard_deadline_minutes": null,
+          "weight": 4
+        },
+        {
+          "task_id": "T4",
+          "duration_slots": 4,
+          "duration_minutes": 20,
+          "due_slots": 8,
+          "due_minutes": 40,
+          "hard_deadline_slots": null,
+          "hard_deadline_minutes": null,
+          "weight": 3
+        }
+      ],
+      "semantic_equivalence_verified": true,
+      "verification": "source constraint snapshot and SHA-256 unchanged; all time conversions round-trip; every predecessor edge represented once"
+    },
+    {
+      "case_id": "case-00200872",
+      "seed": 200872,
+      "transform_seed": 20261213,
+      "source_constraints_sha256": "20b9f5254fa0b7b0fb02e15abf8bc3205ecac9c5a461da82666f444d649ee4c5",
+      "hard_text_sha256": "4c6a7d2336f6de8f27ffdea636064b4040ada55d97feba66659c5d6aa3fff1ca",
+      "transforms": [
+        "synonym_paraphrase",
+        "information_reordering",
+        "explicitly_marked_distractor",
+        "implicit_precedence",
+        "five_minute_unit_conversion",
+        "mixed_number_formats"
+      ],
+      "task_order": [
+        "T2",
+        "T1",
+        "T5",
+        "T4",
+        "T3"
+      ],
+      "dependency_edges_in_text": [
+        "T1>T4",
+        "T2>T5"
+      ],
+      "time_conversion_minutes_per_slot": 5,
+      "numeric_mapping": [
+        {
+          "task_id": "T2",
+          "duration_slots": 1,
+          "duration_minutes": 5,
+          "due_slots": 9,
+          "due_minutes": 45,
+          "hard_deadline_slots": null,
+          "hard_deadline_minutes": null,
+          "weight": 3
+        },
+        {
+          "task_id": "T1",
+          "duration_slots": 1,
+          "duration_minutes": 5,
+          "due_slots": 2,
+          "due_minutes": 10,
+          "hard_deadline_slots": null,
+          "hard_deadline_minutes": null,
+          "weight": 5
+        },
+        {
+          "task_id": "T5",
+          "duration_slots": 1,
+          "duration_minutes": 5,
+          "due_slots": 2,
+          "due_minutes": 10,
+          "hard_deadline_slots": null,
+          "hard_deadline_minutes": null,
+          "weight": 1
+        },
+        {
+          "task_id": "T4",
+          "duration_slots": 1,
+          "duration_minutes": 5,
+          "due_slots": 2,
+          "due_minutes": 10,
+          "hard_deadline_slots": null,
+          "hard_deadline_minutes": null,
+          "weight": 5
+        },
+        {
+          "task_id": "T3",
+          "duration_slots": 1,
+          "duration_minutes": 5,
+          "due_slots": 9,
+          "due_minutes": 45,
+          "hard_deadline_slots": null,
+          "hard_deadline_minutes": null,
+          "weight": 5
+        }
+      ],
+      "semantic_equivalence_verified": true,
+      "verification": "source constraint snapshot and SHA-256 unchanged; all time conversions round-trip; every predecessor edge represented once"
+    },
+    {
+      "case_id": "case-00200901",
+      "seed": 200901,
+      "transform_seed": 20261213,
+      "source_constraints_sha256": "a8e1debe0ee4ae083e3021fa019e0a35d16393f046d16dd3265d226d5d75e929",
+      "hard_text_sha256": "5dd1d54aeca14866ff70140bfe6d2f2b1f0613b5e0adfb4322a6d1c8ad07064c",
+      "transforms": [
+        "synonym_paraphrase",
+        "information_reordering",
+        "explicitly_marked_distractor",
+        "implicit_precedence",
+        "five_minute_unit_conversion",
+        "mixed_number_formats"
+      ],
+      "task_order": [
+        "T3",
+        "T1",
+        "T6",
+        "T5",
+        "T4",
+        "T2"
+      ],
+      "dependency_edges_in_text": [
+        "T1>T4",
+        "T2>T5",
+        "T3>T6"
+      ],
+      "time_conversion_minutes_per_slot": 5,
+      "numeric_mapping": [
+        {
+          "task_id": "T3",
+          "duration_slots": 2,
+          "duration_minutes": 10,
+          "due_slots": 12,
+          "due_minutes": 60,
+          "hard_deadline_slots": 12,
+          "hard_deadline_minutes": 60,
+          "weight": 4
+        },
+        {
+          "task_id": "T1",
+          "duration_slots": 1,
+          "duration_minutes": 5,
+          "due_slots": 11,
+          "due_minutes": 55,
+          "hard_deadline_slots": null,
+          "hard_deadline_minutes": null,
+          "weight": 2
+        },
+        {
+          "task_id": "T6",
+          "duration_slots": 2,
+          "duration_minutes": 10,
+          "due_slots": 10,
+          "due_minutes": 50,
+          "hard_deadline_slots": null,
+          "hard_deadline_minutes": null,
+          "weight": 4
+        },
+        {
+          "task_id": "T5",
+          "duration_slots": 1,
+          "duration_minutes": 5,
+          "due_slots": 11,
+          "due_minutes": 55,
+          "hard_deadline_slots": 4,
+          "hard_deadline_minutes": 20,
+          "weight": 4
+        },
+        {
+          "task_id": "T4",
+          "duration_slots": 2,
+          "duration_minutes": 10,
+          "due_slots": 8,
+          "due_minutes": 40,
+          "hard_deadline_slots": null,
+          "hard_deadline_minutes": null,
+          "weight": 5
+        },
+        {
+          "task_id": "T2",
+          "duration_slots": 2,
+          "duration_minutes": 10,
+          "due_slots": 10,
+          "due_minutes": 50,
+          "hard_deadline_slots": null,
+          "hard_deadline_minutes": null,
+          "weight": 1
+        }
+      ],
+      "semantic_equivalence_verified": true,
+      "verification": "source constraint snapshot and SHA-256 unchanged; all time conversions round-trip; every predecessor edge represented once"
+    },
+    {
+      "case_id": "case-00200926",
+      "seed": 200926,
+      "transform_seed": 20261213,
+      "source_constraints_sha256": "0efa9ef72703f9d1e26c8b53fb129185f44b0a916209fc504888897bc587ed6a",
+      "hard_text_sha256": "a0d136416507d057c2935290db70ad16852f01df80f54349ae26c235b7ed77ff",
+      "transforms": [
+        "synonym_paraphrase",
+        "information_reordering",
+        "explicitly_marked_distractor",
+        "implicit_precedence",
+        "five_minute_unit_conversion",
+        "mixed_number_formats"
+      ],
+      "task_order": [
+        "T4",
+        "T1",
+        "T3",
+        "T2"
+      ],
+      "dependency_edges_in_text": [
+        "T1>T4"
+      ],
+      "time_conversion_minutes_per_slot": 5,
+      "numeric_mapping": [
+        {
+          "task_id": "T4",
+          "duration_slots": 1,
+          "duration_minutes": 5,
+          "due_slots": 2,
+          "due_minutes": 10,
+          "hard_deadline_slots": null,
+          "hard_deadline_minutes": null,
+          "weight": 5
+        },
+        {
+          "task_id": "T1",
+          "duration_slots": 1,
+          "duration_minutes": 5,
+          "due_slots": 2,
+          "due_minutes": 10,
+          "hard_deadline_slots": null,
+          "hard_deadline_minutes": null,
+          "weight": 2
+        },
+        {
+          "task_id": "T3",
+          "duration_slots": 1,
+          "duration_minutes": 5,
+          "due_slots": 9,
+          "due_minutes": 45,
+          "hard_deadline_slots": 6,
+          "hard_deadline_minutes": 30,
+          "weight": 3
+        },
+        {
+          "task_id": "T2",
+          "duration_slots": 2,
+          "duration_minutes": 10,
+          "due_slots": 11,
+          "due_minutes": 55,
+          "hard_deadline_slots": null,
+          "hard_deadline_minutes": null,
+          "weight": 1
+        }
+      ],
+      "semantic_equivalence_verified": true,
+      "verification": "source constraint snapshot and SHA-256 unchanged; all time conversions round-trip; every predecessor edge represented once"
+    },
+    {
+      "case_id": "case-00200997",
+      "seed": 200997,
+      "transform_seed": 20261213,
+      "source_constraints_sha256": "ae2c9f77f4c01e7fa6204d3b08af47020b6bd062e95e49839dfc8cecff1be25c",
+      "hard_text_sha256": "b30fb82ab7972b695c5918b39868cf8876717b5027ada408a646509e432d7a3e",
+      "transforms": [
+        "synonym_paraphrase",
+        "information_reordering",
+        "explicitly_marked_distractor",
+        "implicit_precedence",
+        "five_minute_unit_conversion",
+        "mixed_number_formats"
+      ],
+      "task_order": [
+        "T1",
+        "T3",
+        "T6",
+        "T2",
+        "T5",
+        "T4"
+      ],
+      "dependency_edges_in_text": [
+        "T1>T3",
+        "T2>T5",
+        "T3>T4"
+      ],
+      "time_conversion_minutes_per_slot": 5,
+      "numeric_mapping": [
+        {
+          "task_id": "T1",
+          "duration_slots": 1,
+          "duration_minutes": 5,
+          "due_slots": 3,
+          "due_minutes": 15,
+          "hard_deadline_slots": 6,
+          "hard_deadline_minutes": 30,
+          "weight": 3
+        },
+        {
+          "task_id": "T3",
+          "duration_slots": 1,
+          "duration_minutes": 5,
+          "due_slots": 5,
+          "due_minutes": 25,
+          "hard_deadline_slots": null,
+          "hard_deadline_minutes": null,
+          "weight": 4
+        },
+        {
+          "task_id": "T6",
+          "duration_slots": 1,
+          "duration_minutes": 5,
+          "due_slots": 12,
+          "due_minutes": 60,
+          "hard_deadline_slots": null,
+          "hard_deadline_minutes": null,
+          "weight": 3
+        },
+        {
+          "task_id": "T2",
+          "duration_slots": 2,
+          "duration_minutes": 10,
+          "due_slots": 9,
+          "due_minutes": 45,
+          "hard_deadline_slots": 5,
+          "hard_deadline_minutes": 25,
+          "weight": 5
+        },
+        {
+          "task_id": "T5",
+          "duration_slots": 2,
+          "duration_minutes": 10,
+          "due_slots": 12,
+          "due_minutes": 60,
+          "hard_deadline_slots": null,
+          "hard_deadline_minutes": null,
+          "weight": 5
+        },
+        {
+          "task_id": "T4",
+          "duration_slots": 2,
+          "duration_minutes": 10,
+          "due_slots": 2,
+          "due_minutes": 10,
+          "hard_deadline_slots": null,
+          "hard_deadline_minutes": null,
+          "weight": 2
+        }
+      ],
+      "semantic_equivalence_verified": true,
+      "verification": "source constraint snapshot and SHA-256 unchanged; all time conversions round-trip; every predecessor edge represented once"
+    },
+    {
+      "case_id": "case-00201003",
+      "seed": 201003,
+      "transform_seed": 20261213,
+      "source_constraints_sha256": "a1654eb0a8cff4e13cc7e55ae77dbbb1ce7821da5a3a8abceaf8e0613c65f862",
+      "hard_text_sha256": "964c13bdd3e93771f4c69d43313af4d5eb63a031f329aadfa0e0a7561204553b",
+      "transforms": [
+        "synonym_paraphrase",
+        "information_reordering",
+        "explicitly_marked_distractor",
+        "implicit_precedence",
+        "five_minute_unit_conversion",
+        "mixed_number_formats"
+      ],
+      "task_order": [
+        "T6",
+        "T5",
+        "T2",
+        "T3",
+        "T4",
+        "T1",
+        "T7"
+      ],
+      "dependency_edges_in_text": [
+        "T1>T4",
+        "T2>T3",
+        "T4>T6"
+      ],
+      "time_conversion_minutes_per_slot": 5,
+      "numeric_mapping": [
+        {
+          "task_id": "T6",
+          "duration_slots": 2,
+          "duration_minutes": 10,
+          "due_slots": 12,
+          "due_minutes": 60,
+          "hard_deadline_slots": null,
+          "hard_deadline_minutes": null,
+          "weight": 5
+        },
+        {
+          "task_id": "T5",
+          "duration_slots": 2,
+          "duration_minutes": 10,
+          "due_slots": 12,
+          "due_minutes": 60,
+          "hard_deadline_slots": 12,
+          "hard_deadline_minutes": 60,
+          "weight": 4
+        },
+        {
+          "task_id": "T2",
+          "duration_slots": 1,
+          "duration_minutes": 5,
+          "due_slots": 10,
+          "due_minutes": 50,
+          "hard_deadline_slots": 4,
+          "hard_deadline_minutes": 20,
+          "weight": 3
+        },
+        {
+          "task_id": "T3",
+          "duration_slots": 2,
+          "duration_minutes": 10,
+          "due_slots": 11,
+          "due_minutes": 55,
+          "hard_deadline_slots": null,
+          "hard_deadline_minutes": null,
+          "weight": 3
+        },
+        {
+          "task_id": "T4",
+          "duration_slots": 2,
+          "duration_minutes": 10,
+          "due_slots": 3,
+          "due_minutes": 15,
+          "hard_deadline_slots": null,
+          "hard_deadline_minutes": null,
+          "weight": 5
+        },
+        {
+          "task_id": "T1",
+          "duration_slots": 2,
+          "duration_minutes": 10,
+          "due_slots": 10,
+          "due_minutes": 50,
+          "hard_deadline_slots": null,
+          "hard_deadline_minutes": null,
+          "weight": 1
+        },
+        {
+          "task_id": "T7",
+          "duration_slots": 2,
+          "duration_minutes": 10,
+          "due_slots": 7,
+          "due_minutes": 35,
+          "hard_deadline_slots": null,
+          "hard_deadline_minutes": null,
+          "weight": 4
+        }
+      ],
+      "semantic_equivalence_verified": true,
+      "verification": "source constraint snapshot and SHA-256 unchanged; all time conversions round-trip; every predecessor edge represented once"
+    },
+    {
+      "case_id": "case-00201015",
+      "seed": 201015,
+      "transform_seed": 20261213,
+      "source_constraints_sha256": "d997c453961ba913f48f095a37a147e202b0d44e4b90edf385be8cdae386850d",
+      "hard_text_sha256": "4753358ef7b79b6dbd4a52b575b701c3c86a68c3347397eab5702636a8cd5a9b",
+      "transforms": [
+        "synonym_paraphrase",
+        "information_reordering",
+        "explicitly_marked_distractor",
+        "implicit_precedence",
+        "five_minute_unit_conversion",
+        "mixed_number_formats"
+      ],
+      "task_order": [
+        "T5",
+        "T3",
+        "T7",
+        "T8",
+        "T2",
+        "T6",
+        "T4",
+        "T1"
+      ],
+      "dependency_edges_in_text": [
+        "T1>T4",
+        "T2>T5",
+        "T3>T8",
+        "T4>T6",
+        "T5>T7"
+      ],
+      "time_conversion_minutes_per_slot": 5,
+      "numeric_mapping": [
+        {
+          "task_id": "T5",
+          "duration_slots": 1,
+          "duration_minutes": 5,
+          "due_slots": 2,
+          "due_minutes": 10,
+          "hard_deadline_slots": null,
+          "hard_deadline_minutes": null,
+          "weight": 5
+        },
+        {
+          "task_id": "T3",
+          "duration_slots": 2,
+          "duration_minutes": 10,
+          "due_slots": 4,
+          "due_minutes": 20,
+          "hard_deadline_slots": null,
+          "hard_deadline_minutes": null,
+          "weight": 4
+        },
+        {
+          "task_id": "T7",
+          "duration_slots": 1,
+          "duration_minutes": 5,
+          "due_slots": 2,
+          "due_minutes": 10,
+          "hard_deadline_slots": null,
+          "hard_deadline_minutes": null,
+          "weight": 3
+        },
+        {
+          "task_id": "T8",
+          "duration_slots": 2,
+          "duration_minutes": 10,
+          "due_slots": 3,
+          "due_minutes": 15,
+          "hard_deadline_slots": null,
+          "hard_deadline_minutes": null,
+          "weight": 3
+        },
+        {
+          "task_id": "T2",
+          "duration_slots": 1,
+          "duration_minutes": 5,
+          "due_slots": 9,
+          "due_minutes": 45,
+          "hard_deadline_slots": null,
+          "hard_deadline_minutes": null,
+          "weight": 3
+        },
+        {
+          "task_id": "T6",
+          "duration_slots": 1,
+          "duration_minutes": 5,
+          "due_slots": 11,
+          "due_minutes": 55,
+          "hard_deadline_slots": null,
+          "hard_deadline_minutes": null,
+          "weight": 1
+        },
+        {
+          "task_id": "T4",
+          "duration_slots": 1,
+          "duration_minutes": 5,
+          "due_slots": 9,
+          "due_minutes": 45,
+          "hard_deadline_slots": null,
+          "hard_deadline_minutes": null,
+          "weight": 1
+        },
+        {
+          "task_id": "T1",
+          "duration_slots": 1,
+          "duration_minutes": 5,
+          "due_slots": 10,
+          "due_minutes": 50,
+          "hard_deadline_slots": null,
+          "hard_deadline_minutes": null,
+          "weight": 5
+        }
+      ],
+      "semantic_equivalence_verified": true,
+      "verification": "source constraint snapshot and SHA-256 unchanged; all time conversions round-trip; every predecessor edge represented once"
+    },
+    {
+      "case_id": "case-00201021",
+      "seed": 201021,
+      "transform_seed": 20261213,
+      "source_constraints_sha256": "2aa7853a9c2995826fdb516d2f8c82793aa3c653b1b3d2335493332ab4f452df",
+      "hard_text_sha256": "0b25da45571b637b3d3acf01fdd6b8640be2b2832383b41b08ce46d8d7be319a",
+      "transforms": [
+        "synonym_paraphrase",
+        "information_reordering",
+        "explicitly_marked_distractor",
+        "implicit_precedence",
+        "five_minute_unit_conversion",
+        "mixed_number_formats"
+      ],
+      "task_order": [
+        "T2",
+        "T5",
+        "T4",
+        "T3",
+        "T1",
+        "T6"
+      ],
+      "dependency_edges_in_text": [
+        "T1>T4",
+        "T4>T5"
+      ],
+      "time_conversion_minutes_per_slot": 5,
+      "numeric_mapping": [
+        {
+          "task_id": "T2",
+          "duration_slots": 2,
+          "duration_minutes": 10,
+          "due_slots": 12,
+          "due_minutes": 60,
+          "hard_deadline_slots": 11,
+          "hard_deadline_minutes": 55,
+          "weight": 4
+        },
+        {
+          "task_id": "T5",
+          "duration_slots": 1,
+          "duration_minutes": 5,
+          "due_slots": 8,
+          "due_minutes": 40,
+          "hard_deadline_slots": 11,
+          "hard_deadline_minutes": 55,
+          "weight": 3
+        },
+        {
+          "task_id": "T4",
+          "duration_slots": 1,
+          "duration_minutes": 5,
+          "due_slots": 9,
+          "due_minutes": 45,
+          "hard_deadline_slots": 5,
+          "hard_deadline_minutes": 25,
+          "weight": 5
+        },
+        {
+          "task_id": "T3",
+          "duration_slots": 2,
+          "duration_minutes": 10,
+          "due_slots": 2,
+          "due_minutes": 10,
+          "hard_deadline_slots": null,
+          "hard_deadline_minutes": null,
+          "weight": 5
+        },
+        {
+          "task_id": "T1",
+          "duration_slots": 1,
+          "duration_minutes": 5,
+          "due_slots": 3,
+          "due_minutes": 15,
+          "hard_deadline_slots": 12,
+          "hard_deadline_minutes": 60,
+          "weight": 1
+        },
+        {
+          "task_id": "T6",
+          "duration_slots": 2,
+          "duration_minutes": 10,
+          "due_slots": 11,
+          "due_minutes": 55,
+          "hard_deadline_slots": 8,
+          "hard_deadline_minutes": 40,
+          "weight": 2
+        }
+      ],
+      "semantic_equivalence_verified": true,
+      "verification": "source constraint snapshot and SHA-256 unchanged; all time conversions round-trip; every predecessor edge represented once"
+    },
+    {
+      "case_id": "case-00201105",
+      "seed": 201105,
+      "transform_seed": 20261213,
+      "source_constraints_sha256": "7ef29d3646d8d3000d49c5391fe86159a65e1395180b4d5911ca8a052dfabfb1",
+      "hard_text_sha256": "2427a5583df7f8190ef3b3f6fcc13fdd621b978c8b82660ddd1dce51dfd8f4e1",
+      "transforms": [
+        "synonym_paraphrase",
+        "information_reordering",
+        "explicitly_marked_distractor",
+        "implicit_precedence",
+        "five_minute_unit_conversion",
+        "mixed_number_formats"
+      ],
+      "task_order": [
+        "T6",
+        "T2",
+        "T4",
+        "T5",
+        "T7",
+        "T1",
+        "T3"
+      ],
+      "dependency_edges_in_text": [
+        "T1>T3",
+        "T2>T4",
+        "T4>T5",
+        "T6>T7"
+      ],
+      "time_conversion_minutes_per_slot": 5,
+      "numeric_mapping": [
+        {
+          "task_id": "T6",
+          "duration_slots": 1,
+          "duration_minutes": 5,
+          "due_slots": 6,
+          "due_minutes": 30,
+          "hard_deadline_slots": null,
+          "hard_deadline_minutes": null,
+          "weight": 1
+        },
+        {
+          "task_id": "T2",
+          "duration_slots": 2,
+          "duration_minutes": 10,
+          "due_slots": 8,
+          "due_minutes": 40,
+          "hard_deadline_slots": null,
+          "hard_deadline_minutes": null,
+          "weight": 5
+        },
+        {
+          "task_id": "T4",
+          "duration_slots": 1,
+          "duration_minutes": 5,
+          "due_slots": 5,
+          "due_minutes": 25,
+          "hard_deadline_slots": 6,
+          "hard_deadline_minutes": 30,
+          "weight": 4
+        },
+        {
+          "task_id": "T5",
+          "duration_slots": 2,
+          "duration_minutes": 10,
+          "due_slots": 4,
+          "due_minutes": 20,
+          "hard_deadline_slots": null,
+          "hard_deadline_minutes": null,
+          "weight": 5
+        },
+        {
+          "task_id": "T7",
+          "duration_slots": 2,
+          "duration_minutes": 10,
+          "due_slots": 11,
+          "due_minutes": 55,
+          "hard_deadline_slots": null,
+          "hard_deadline_minutes": null,
+          "weight": 4
+        },
+        {
+          "task_id": "T1",
+          "duration_slots": 2,
+          "duration_minutes": 10,
+          "due_slots": 12,
+          "due_minutes": 60,
+          "hard_deadline_slots": null,
+          "hard_deadline_minutes": null,
+          "weight": 3
+        },
+        {
+          "task_id": "T3",
+          "duration_slots": 2,
+          "duration_minutes": 10,
+          "due_slots": 6,
+          "due_minutes": 30,
+          "hard_deadline_slots": 12,
+          "hard_deadline_minutes": 60,
+          "weight": 1
+        }
+      ],
+      "semantic_equivalence_verified": true,
+      "verification": "source constraint snapshot and SHA-256 unchanged; all time conversions round-trip; every predecessor edge represented once"
+    },
+    {
+      "case_id": "case-00201141",
+      "seed": 201141,
+      "transform_seed": 20261213,
+      "source_constraints_sha256": "d24a62cb015aed600951c402bb521b0272de0190a7997db8db04daaa45b05e5d",
+      "hard_text_sha256": "482f71964e97963905f06d391cd303ec0a32ebe5aaa656cd36969c885abad98d",
+      "transforms": [
+        "synonym_paraphrase",
+        "information_reordering",
+        "explicitly_marked_distractor",
+        "implicit_precedence",
+        "five_minute_unit_conversion",
+        "mixed_number_formats"
+      ],
+      "task_order": [
+        "T3",
+        "T4",
+        "T2",
+        "T1",
+        "T5"
+      ],
+      "dependency_edges_in_text": [
+        "T1>T4",
+        "T2>T3",
+        "T4>T5"
+      ],
+      "time_conversion_minutes_per_slot": 5,
+      "numeric_mapping": [
+        {
+          "task_id": "T3",
+          "duration_slots": 2,
+          "duration_minutes": 10,
+          "due_slots": 12,
+          "due_minutes": 60,
+          "hard_deadline_slots": null,
+          "hard_deadline_minutes": null,
+          "weight": 1
+        },
+        {
+          "task_id": "T4",
+          "duration_slots": 1,
+          "duration_minutes": 5,
+          "due_slots": 2,
+          "due_minutes": 10,
+          "hard_deadline_slots": null,
+          "hard_deadline_minutes": null,
+          "weight": 1
+        },
+        {
+          "task_id": "T2",
+          "duration_slots": 1,
+          "duration_minutes": 5,
+          "due_slots": 3,
+          "due_minutes": 15,
+          "hard_deadline_slots": 2,
+          "hard_deadline_minutes": 10,
+          "weight": 4
+        },
+        {
+          "task_id": "T1",
+          "duration_slots": 2,
+          "duration_minutes": 10,
+          "due_slots": 11,
+          "due_minutes": 55,
+          "hard_deadline_slots": null,
+          "hard_deadline_minutes": null,
+          "weight": 2
+        },
+        {
+          "task_id": "T5",
+          "duration_slots": 2,
+          "duration_minutes": 10,
+          "due_slots": 9,
+          "due_minutes": 45,
+          "hard_deadline_slots": null,
+          "hard_deadline_minutes": null,
+          "weight": 2
+        }
+      ],
+      "semantic_equivalence_verified": true,
+      "verification": "source constraint snapshot and SHA-256 unchanged; all time conversions round-trip; every predecessor edge represented once"
+    },
+    {
+      "case_id": "case-00201178",
+      "seed": 201178,
+      "transform_seed": 20261213,
+      "source_constraints_sha256": "917b8aadefc7ae63df25e41e63aa5967ebbda954f512831b9bf770f42d741c5b",
+      "hard_text_sha256": "dc1c83ec8f90f7f5484d27224a79576eb3a4f601641ded1c23b4bcf9fc01bab2",
+      "transforms": [
+        "synonym_paraphrase",
+        "information_reordering",
+        "explicitly_marked_distractor",
+        "implicit_precedence",
+        "five_minute_unit_conversion",
+        "mixed_number_formats"
+      ],
+      "task_order": [
+        "T3",
+        "T4",
+        "T5",
+        "T1",
+        "T2"
+      ],
+      "dependency_edges_in_text": [
+        "T1>T3",
+        "T4>T5"
+      ],
+      "time_conversion_minutes_per_slot": 5,
+      "numeric_mapping": [
+        {
+          "task_id": "T3",
+          "duration_slots": 2,
+          "duration_minutes": 10,
+          "due_slots": 11,
+          "due_minutes": 55,
+          "hard_deadline_slots": null,
+          "hard_deadline_minutes": null,
+          "weight": 1
+        },
+        {
+          "task_id": "T4",
+          "duration_slots": 1,
+          "duration_minutes": 5,
+          "due_slots": 8,
+          "due_minutes": 40,
+          "hard_deadline_slots": null,
+          "hard_deadline_minutes": null,
+          "weight": 5
+        },
+        {
+          "task_id": "T5",
+          "duration_slots": 2,
+          "duration_minutes": 10,
+          "due_slots": 10,
+          "due_minutes": 50,
+          "hard_deadline_slots": null,
+          "hard_deadline_minutes": null,
+          "weight": 1
+        },
+        {
+          "task_id": "T1",
+          "duration_slots": 2,
+          "duration_minutes": 10,
+          "due_slots": 12,
+          "due_minutes": 60,
+          "hard_deadline_slots": null,
+          "hard_deadline_minutes": null,
+          "weight": 5
+        },
+        {
+          "task_id": "T2",
+          "duration_slots": 2,
+          "duration_minutes": 10,
+          "due_slots": 8,
+          "due_minutes": 40,
+          "hard_deadline_slots": null,
+          "hard_deadline_minutes": null,
+          "weight": 5
+        }
+      ],
+      "semantic_equivalence_verified": true,
+      "verification": "source constraint snapshot and SHA-256 unchanged; all time conversions round-trip; every predecessor edge represented once"
+    },
+    {
+      "case_id": "case-00201190",
+      "seed": 201190,
+      "transform_seed": 20261213,
+      "source_constraints_sha256": "2f4077e0fd6a27bc568f2b746302dd5b61c7a137de264fd0f0530ef8a6cbd36c",
+      "hard_text_sha256": "d03d7f364e53bb9f84c80131d9ad27f8b43a7da33dc3fe42b95dcd319cf30ec4",
+      "transforms": [
+        "synonym_paraphrase",
+        "information_reordering",
+        "explicitly_marked_distractor",
+        "implicit_precedence",
+        "five_minute_unit_conversion",
+        "mixed_number_formats"
+      ],
+      "task_order": [
+        "T4",
+        "T1",
+        "T2",
+        "T3"
+      ],
+      "dependency_edges_in_text": [
+        "T1>T2",
+        "T2>T3",
+        "T3>T4"
+      ],
+      "time_conversion_minutes_per_slot": 5,
+      "numeric_mapping": [
+        {
+          "task_id": "T4",
+          "duration_slots": 4,
+          "duration_minutes": 20,
+          "due_slots": 8,
+          "due_minutes": 40,
+          "hard_deadline_slots": null,
+          "hard_deadline_minutes": null,
+          "weight": 2
+        },
+        {
+          "task_id": "T1",
+          "duration_slots": 4,
+          "duration_minutes": 20,
+          "due_slots": 8,
+          "due_minutes": 40,
+          "hard_deadline_slots": null,
+          "hard_deadline_minutes": null,
+          "weight": 5
+        },
+        {
+          "task_id": "T2",
+          "duration_slots": 4,
+          "duration_minutes": 20,
+          "due_slots": 12,
+          "due_minutes": 60,
+          "hard_deadline_slots": null,
+          "hard_deadline_minutes": null,
+          "weight": 1
+        },
+        {
+          "task_id": "T3",
+          "duration_slots": 4,
+          "duration_minutes": 20,
+          "due_slots": 4,
+          "due_minutes": 20,
+          "hard_deadline_slots": null,
+          "hard_deadline_minutes": null,
+          "weight": 5
+        }
+      ],
+      "semantic_equivalence_verified": true,
+      "verification": "source constraint snapshot and SHA-256 unchanged; all time conversions round-trip; every predecessor edge represented once"
+    }
+  ]
+}
